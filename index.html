@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英语期末复习 · Unit 1–6 词汇与题型训练</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f6f4;color:#111;line-height:1.55}
+header{background:#14532d;color:#fff;padding:18px 16px}
+header h1{margin:0;font-size:22px}
+header p{margin:6px 0 0;font-size:14px;opacity:.92}
+.wrap{max-width:980px;margin:0 auto;padding:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.tabs button,.btn{border:2px solid #14532d;background:#fff;color:#14532d;font-weight:700;border-radius:8px;padding:9px 14px;cursor:pointer;font-size:15px}
+.tabs button.active,.btn.primary{background:#16a34a;border-color:#16a34a;color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.card{background:#fff;border:1px solid #cfd8cf;border-radius:10px;padding:16px;margin:12px 0}
+.warn{background:#fff7e6;border:2px solid #d97706;border-radius:10px;padding:12px 16px;margin:12px 0;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{background:#eef7ee;border:1px solid #b9d8b9;border-radius:8px;padding:10px;text-align:center}
+.stat b{font-size:22px;display:block}
+label{font-weight:700;margin-right:6px}
+select,input[type=text],input[type=search]{font-size:16px;padding:8px;border:1.5px solid #888;border-radius:6px;margin:4px 8px 4px 0;background:#fff;color:#111}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.qmeta{color:#444;font-size:14px;font-weight:700}
+.qtext{font-size:24px;font-weight:800;margin:12px 0;word-break:break-word}
+.qtext .pos{font-size:16px;color:#555;font-weight:700}
+.opts{display:grid;gap:10px;margin:12px 0}
+.opt{text-align:left;font-size:17px;font-weight:600;padding:12px 14px;border:2px solid #9db89d;border-radius:8px;background:#fff;cursor:pointer;color:#111}
+.opt:hover{border-color:#16a34a}
+.opt.sel{border-color:#14532d;background:#e7f6e7}
+.opt.right{border-color:#15803d;background:#dcfce7}
+.opt.wrong{border-color:#b91c1c;background:#fee2e2}
+.feedback{font-weight:800;margin:10px 0;min-height:24px}
+.ok{color:#15803d}.bad{color:#b91c1c}
+.timer{font-size:20px;font-weight:800;color:#b91c1c}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid #ccd6cc;padding:7px 8px;text-align:left;vertical-align:top}
+th{background:#eef7ee}
+.en{font-weight:800}
+.small{font-size:13px;color:#555}
+.hidden{display:none!important}
+.flash{border:2px solid #14532d;border-radius:12px;padding:34px 18px;text-align:center;cursor:pointer;background:#fff;min-height:190px}
+.flash .big{font-size:34px;font-weight:800;word-break:break-word}
+.flash .mean{font-size:20px;font-weight:700;margin-top:14px}
+.bank{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:12px 0}
+.bank div{border:1.5px solid #9db89d;border-radius:6px;padding:7px 10px;font-weight:700;background:#fbfdfb}
+.blank{display:inline-block;width:52px;text-align:center;font-size:18px;font-weight:800;text-transform:uppercase;padding:2px 4px;margin:0 3px;border:2px solid #14532d;border-radius:5px}
+.passage{font-size:17px;line-height:1.9}
+.passage mark{background:#fef08a;padding:0 2px;border-radius:3px}
+.review-item{border-top:1px solid #ddd;padding:10px 0}
+kbd{background:#eee;border:1px solid #bbb;border-bottom-width:2px;border-radius:4px;padding:0 5px;font-family:inherit}
+@media(max-width:640px){
+ body{overflow-x:hidden}
+ header{padding:14px 12px}header h1{font-size:19px}header p{font-size:13px}
+ .wrap{padding:10px 10px calc(18px + env(safe-area-inset-bottom))}
+ .tabs{position:sticky;top:0;z-index:20;background:#f4f6f4;padding:8px 0;margin:0 0 10px;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ .tabs::-webkit-scrollbar{display:none}
+ .tabs button{flex:0 0 auto;padding:10px 12px;font-size:14px;min-height:44px}
+ .card{padding:13px 12px;margin:10px 0;border-radius:9px}
+ .warn{padding:11px 12px;font-size:14px}
+ .grid{grid-template-columns:1fr 1fr;gap:8px}.stat b{font-size:19px}
+ .controls{gap:8px}.controls label{flex:0 0 auto}
+ .controls select,.controls input[type=search]{flex:1 1 150px;min-height:44px;margin:0}
+ .btn{min-height:44px;padding:10px 13px}
+ .qtext{font-size:21px}.opt{font-size:16px;padding:13px 12px;min-height:52px}
+ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14px}
+ th,td{padding:6px 7px}
+ .flash{padding:26px 12px;min-height:170px}.flash .big{font-size:27px}.flash .mean{font-size:18px}
+ .bank{grid-template-columns:1fr 1fr;gap:7px}.bank div{padding:8px;font-size:14px;word-break:break-word}
+ .passage{font-size:16.5px;line-height:2}
+ .blank{width:56px;height:40px;font-size:18px}
+ h2{font-size:19px}h3{font-size:17px}
+ ol,ul{padding-left:22px}
+}
+@media print{.tabs,header p,.no-print{display:none}body{background:#fff}.card{border:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>英语期末复习 · Unit 1–6</h1>
+<p>12月26日 18:30–20:00 机考｜词汇单选 25分 · 阅读 40分 · 作文 25分 · Banked Cloze 10分｜本文件离线可用，进度保存在本浏览器</p>
+</header>
+<div class="wrap">
+<div class="warn">Banked Cloze 只能填大写字母，写单词零分。选项顺序可能打乱，不要背字母位置，要认词。</div>
+<div class="tabs" id="tabs">
+<button data-tab="home" class="active">考场地图</button>
+<button data-tab="quiz">词汇单选</button>
+<button data-tab="cloze">Banked Cloze</button>
+<button data-tab="reading">阅读限时</button>
+<button data-tab="flash">闪卡速刷</button>
+<button data-tab="list">词表 / 错题本</button>
+<button data-tab="writing">作文可用词</button>
+</div>
+
+<section id="tab-home">
+<div class="grid" id="homeStats"></div>
+<div class="card">
+<h2>90 分钟怎么分配（建议）</h2>
+<table>
+<tr><th>题型</th><th>分值</th><th>建议用时</th><th>在这里练什么</th></tr>
+<tr><td><b>词汇单选</b> 25题</td><td>25</td><td>15 分钟</td><td>单词+短语释义识别、短语介词搭配。点「词汇单选」选 25 题模拟。</td></tr>
+<tr><td><b>阅读</b> 4篇20题</td><td>40</td><td>36 分钟（每篇约9分钟）</td><td>先看题再定位；生词靠上下文猜。本页有 2 篇限时阅读。</td></tr>
+<tr><td><b>Banked Cloze</b> 10空</td><td>10</td><td>9 分钟</td><td>15个选项选10个，只填大写字母。本页 6 篇按单元仿真，选项每次打乱。</td></tr>
+<tr><td><b>作文</b></td><td>25</td><td>25 分钟</td><td>主题与《新视野视听说教程1》六个单元大主题相关（考试说明原文）。按视听说六主题备句架，见「作文可用词」。</td></tr>
+<tr><td>检查</td><td>—</td><td>5 分钟</td><td>重点查 Cloze 是不是大写字母、作文拼写、没做的题有没有蒙上。</td></tr>
+</table>
+<p class="small">说明：词表共 700 条（单词 527、短语 134、专有名词 39）。专有名词默认不进单选（多半是阅读背景），可在词表里查。Cloze 与阅读为按本词表原创的仿真题，不是课后原题；考试 Cloze 范围是 Unit 1–6 课后习题，课后题本身也要过一遍。</p>
+<div class="controls">
+<button class="btn primary" onclick="quickQuiz()">直接来一套 25 题词汇模拟（15分钟）</button>
+<button class="btn" onclick="showTab('cloze')">练 Banked Cloze</button>
+<button class="btn" onclick="showTab('list');setListMode('wrong')">只看错题本</button>
+</div>
+</div>
+<div class="card">
+<h2>剩下几天最划算的用法</h2>
+<ol>
+<li><b>先刷一遍闪卡</b>（按单元），不认识的点「不认识」，它们自动进错题本。</li>
+<li><b>每天 1–2 套 25 题模拟</b>，交卷后只看错题解析，错词当天在词表里再查一遍。</li>
+<li><b>Cloze 每天 2 篇</b>，练到填字母不用想、且能说出每个选项的词性。</li>
+<li><b>作文每单元背 3 个句架</b>，不要背整篇；考试时换例子。</li>
+<li>12月26日当天只扫错题本和作文句架，不再做新题。</li>
+</ol>
+</div>
+</section>
+
+<section id="tab-quiz" class="hidden">
+<div class="card">
+<div class="controls">
+<label>范围</label><select id="qRange"><option value="all">Unit 1–6 全部</option><option>Unit 1</option><option>Unit 2</option><option>Unit 3</option><option>Unit 4</option><option>Unit 5</option><option>Unit 6</option><option value="wrong">只练错题本</option><option value="unknown">只练未掌握</option></select>
+<label>类型</label><select id="qKind"><option value="mix">单词+短语（约 17+8）</option><option value="word">只单词</option><option value="phrase">只短语</option></select>
+<label>方向</label><select id="qDir"><option value="mix">混合（英→中 / 中→英 / 短语填空）</option><option value="en2zh">英 → 中</option><option value="zh2en">中 → 英</option></select>
+<label>题数</label><select id="qCount"><option>10</option><option selected>25</option><option>50</option></select>
+<label>模式</label><select id="qMode"><option value="practice">练习（即时判对错）</option><option value="exam">模拟（交卷后判）</option></select>
+<button class="btn primary" onclick="startQuiz()">开始</button>
+<span class="timer" id="qTimer"></span>
+</div>
+<p class="small">快捷键：<kbd>1</kbd>–<kbd>4</kbd> 或 <kbd>A</kbd>–<kbd>D</kbd> 选答案，<kbd>Enter</kbd> 下一题。干扰项优先同单元、同词性、拼写相近的词，专练易混。</p>
+</div>
+<div class="card hidden" id="quizBox"></div>
+<div class="card hidden" id="quizResult"></div>
+</section>
+
+<section id="tab-cloze" class="hidden">
+<div class="card">
+<div class="controls">
+<label>篇目</label><select id="cSel"></select>
+<button class="btn primary" onclick="startCloze()">开始（选项打乱）</button>
+<span class="timer" id="cTimer"></span>
+</div>
+<p class="small">仿真规则与考试一致：15 个选项、10 个空、每空只填一个大写字母（输入小写会自动转大写，填单词会被拦下）。建议 9 分钟内完成。先判断空格词性，再看搭配和上下文。</p>
+</div>
+<div class="card hidden" id="clozeBox"></div>
+</section>
+
+<section id="tab-reading" class="hidden">
+<div class="card">
+<div class="controls">
+<label>篇目</label><select id="rSel"></select>
+<button class="btn primary" onclick="startReading()">开始限时（9分钟）</button>
+<span class="timer" id="rTimer"></span>
+</div>
+<p class="small">黄底词是本词表里的词，鼠标悬停可看释义——但先自己猜，交卷后再核对。做题顺序：先扫 5 道题的题干，再回原文定位。</p>
+</div>
+<div class="card hidden" id="readingBox"></div>
+</section>
+
+<section id="tab-flash" class="hidden">
+<div class="card">
+<div class="controls">
+<label>范围</label><select id="fRange"><option value="all">Unit 1–6 全部</option><option>Unit 1</option><option>Unit 2</option><option>Unit 3</option><option>Unit 4</option><option>Unit 5</option><option>Unit 6</option><option value="wrong">只刷错题本</option><option value="unknown">只刷未掌握</option></select>
+<label>类型</label><select id="fKind"><option value="mix">单词+短语</option><option value="word">只单词</option><option value="phrase">只短语</option><option value="proper">专有名词</option></select>
+<button class="btn primary" onclick="startFlash()">开始 / 重新洗牌</button>
+<span id="fProg" class="qmeta"></span>
+</div>
+<p class="small">点卡片翻面看释义；<kbd>空格</kbd>翻面，<kbd>←</kbd><kbd>→</kbd>切换。认识就点「认识」，不认识的自动进错题本。</p>
+<div class="flash" id="flashCard" onclick="flipFlash()"><div class="big">点「开始」刷卡</div></div>
+<div class="controls" style="margin-top:12px;justify-content:center">
+<button class="btn" onclick="flashMove(-1)">← 上一张</button>
+<button class="btn" onclick="speakFlash()">🔊 读音</button>
+<button class="btn" onclick="markFlash(false)">不认识</button>
+<button class="btn primary" onclick="markFlash(true)">认识 →</button>
+<button class="btn" onclick="flashMove(1)">下一张 →</button>
+</div>
+</div>
+</section>
+
+<section id="tab-list" class="hidden">
+<div class="card">
+<div class="controls">
+<input type="search" id="lSearch" placeholder="搜英文或中文…" oninput="renderList()">
+<select id="lRange" onchange="renderList()"><option value="all">全部单元</option><option>Unit 1</option><option>Unit 2</option><option>Unit 3</option><option>Unit 4</option><option>Unit 5</option><option>Unit 6</option></select>
+<select id="lKind" onchange="renderList()"><option value="all">全部类型</option><option value="word">单词</option><option value="phrase">短语</option><option value="proper">专有名词</option></select>
+<select id="lMode" onchange="renderList()"><option value="all">全部</option><option value="wrong">只看错题本</option><option value="unknown">只看未掌握</option><option value="known">只看已掌握</option></select>
+<label><input type="checkbox" id="lHideZh" onchange="renderList()"> 遮中文自测</label>
+<button class="btn" onclick="copyWrong()">复制错题本</button>
+<button class="btn" onclick="window.print()">打印本页</button>
+</div>
+<p class="qmeta" id="lCount"></p>
+<div style="overflow-x:auto"><table id="lTable"></table></div>
+</div>
+</section>
+
+<section id="tab-writing" class="hidden">
+<div class="card">
+<h2>作文：按《新视野视听说教程1》六个单元大主题备</h2>
+<p>考试说明原文：「作文 1篇 25分（多题多卷，题库，主题与《新视野视听说教程1》六个单元大主题相关）」。注意和单词分开：单词/短语是读写教程 Unit 1–6，作文主题是视听说教程。下面按视听说六主题给可能考法、可套句子和例子思路，背骨架、考试换例子。主题名按此前素材卡的目录整理，若你的视听说教材单元标题与此不同，以你的书为准。</p>
+<p><b>通用骨架：</b>开头表态 In my opinion, … plays an important role in our daily life. → 理由 First of all, … Besides, … → 举例 Take myself as an example. … → 让步 However, every coin has two sides. → 结尾 In short, … Only in this way can we …</p>
+</div>
+<div id="writingBox"></div>
+</section>
+
+<p class="small">进度与错题保存在当前浏览器（localStorage）。换浏览器或清缓存会重置；重要错题可用「复制错题本」备份。</p>
+</div>
+
+<script>
+const RAW=[["Unit 1","Section A","word","triumph","n.","（尤指苦战后获得的）胜利；成功；成就"],["Unit 1","Section A","word","pledge","vt. / n.","发誓；保证；许诺 / 誓言；誓约；保证"],["Unit 1","Section A","word","pose","vi. / vt.","（为照相或画像而）摆姿势 / 造成、导致（困难或危险）"],["Unit 1","Section A","word","routine","n. / adj.","例行公事；常规；惯例 / 常规的；例行的；惯常的"],["Unit 1","Section A","word","attain","vt.","（通过长时间努力而）得到；获得；赢得"],["Unit 1","Section A","word","foundation","n.","基础"],["Unit 1","Section A","word","resource","n.","① 资源 ② 自然资源"],["Unit 1","Section A","word","faculty","n.","①（美）全体教员 ② 官能；天赋"],["Unit 1","Section A","word","comprehensive","adj.","全面的；综合的；包罗万象的；详尽的"],["Unit 1","Section A","word","facility","n.","（为某种目的提供的）设施；设备（常用复数）"],["Unit 1","Section A","word","community","n.","① 社区 ②（有共同兴趣、宗教等的）群体；团体"],["Unit 1","Section A","word","explore","vt. / v.","探讨、研究（主题、思想等） / 勘探；探测；考察"],["Unit 1","Section A","word","fascinating","adj.","极有吸引力的；迷人的"],["Unit 1","Section A","word","pursue","vt.","① 追求；致力于 ② 追赶；追逐"],["Unit 1","Section A","word","passion","n.","① 强烈的爱好；热爱 ② 强烈的情感；激情"],["Unit 1","Section A","word","unique","adj.","① 特别的；极不寻常的；极好的 ② 不同的；独特的"],["Unit 1","Section A","word","enthusiasm","n.","热爱；热情；热心"],["Unit 1","Section A","word","reap","vt. / v.","收获；获得 / 收割（庄稼）"],["Unit 1","Section A","word","benefit","n. / v.","好处；益处；裨益 / 得益；受惠；使受益；对……有帮助"],["Unit 1","Section A","word","opportunity","n.","机会；时机"],["Unit 1","Section A","word","overwhelm","vt.","（数量大得）使无法对付"],["Unit 1","Section A","word","available","adj.","可获得的；可利用的；现成的"],["Unit 1","Section A","word","assume","vt.","假定；假设；认为"],["Unit 1","Section A","word","emerge","vi.","① 出现；为……所公认 ②（从内部或后方）出现；露出"],["Unit 1","Section A","word","sculpture","n.","雕刻艺术；雕塑艺术"],["Unit 1","Section A","word","draft","n. / vt.","（计划、信件或绘画等的）草稿；草案 / 起草、草拟（法律文件、演讲或信件）"],["Unit 1","Section A","word","draftsman","n.","① 制图员（英式拼法 draughtsman） ②（官方或法律文件的）拟稿人；起草人"],["Unit 1","Section A","word","architect","n.","① 建筑师 ②（计划、政策等的）设计师；缔造者"],["Unit 1","Section A","word","giant","adj.","巨大的；特大的"],["Unit 1","Section A","word","owl","n.","猫头鹰"],["Unit 1","Section A","word","outweigh","vt.","比……更重要；比……更有价值"],["Unit 1","Section A","word","virtually","adv.","① 实际上；几乎；差不多 ② 虚拟地；模拟地"],["Unit 1","Section A","word","enrich","vt.","使丰富；使充实；强化"],["Unit 1","Section A","word","glow","n. / vi.","柔和而稳定的光 / 发出柔和而稳定的光"],["Unit 1","Section A","word","yield","vt. / vi.","① 得出（结果等）② 出产；产生 / 屈从；让步"],["Unit 1","Section A","word","abundant","adj.","大量的；丰富的；充裕的"],["Unit 1","Section A","word","responsibility","n.","①（道德、社会）责任；义务 ② 职责；任务；义务"],["Unit 1","Section A","word","inherit","vt. / v.","沿袭、秉承（信仰、传统或生活方式） / 继承（财产）"],["Unit 1","Section A","word","inheritor","n.","①（生活或思想方式的）后继者；继承人 ② 遗产继承人"],["Unit 1","Section A","word","transmit","vt.","传送；传递；传播"],["Unit 1","Section A","word","acquire","vt.","① 学到、获得（知识、技能） ② 取得；获得"],["Unit 1","Section A","word","prosperous","adj.","富裕的；繁荣的；兴旺的"],["Unit 1","Section A","phrase","remind sb. of sb. / sth.","","① 使某人想起 ② 使某人联想到相似的人或事"],["Unit 1","Section A","phrase","get by (on / with)","","过活；过得去；勉强应付"],["Unit 1","Section A","phrase","make the most of sth.","","最大限度地从……获益；充分利用某事物"],["Unit 1","Section A","phrase","reap the benefits","","收获益处"],["Unit 1","Section A","phrase","in advance","","预先；提前"],["Unit 1","Section A","phrase","stand a chance (of doing sth.)","","有可能成功；有机会获得"],["Unit 1","Section A","phrase","over time","","逐渐地；慢慢地"],["Unit 1","Section A","phrase","all at once","","① 同时 ② 一下子；突然"],["Unit 1","Section A","phrase","take pleasure / delight in (doing) sth.","","以（做）……为乐"],["Unit 1","Section A","phrase","open the door to sth.","","给……以机会；给……敞开方便之门"],["Unit 1","Section A","proper","Leonardo da Vinci","","列奥纳多·达·芬奇（1452–1519，意大利文艺复兴时期艺术家、科学家和工程师）"],["Unit 1","Section B","word","participate","vi.","参加；参与"],["Unit 1","Section B","word","incredible","adj.","① 极好的；极大的 ② 不可相信的；难以置信的"],["Unit 1","Section B","word","deny","vt.","否认；否定"],["Unit 1","Section B","word","undeniably","adv.","不可否认地；无可争辩地"],["Unit 1","Section B","word","depart","v.","离开；启程；动身"],["Unit 1","Section B","word","inquisitive","adj.","① 好学的；好问的 ② 过分好奇的；好打听的"],["Unit 1","Section B","word","engage","vt. / vi.","吸引住（兴趣、注意力） / 参加、参与（活动，常接 in / on / upon）"],["Unit 1","Section B","word","despair","vi. / n.","绝望；感到无望 / 绝望"],["Unit 1","Section B","word","embrace","vt. / v.","欣然接受、乐意采纳（新思想、意见、宗教等） / 抱；拥抱"],["Unit 1","Section B","word","stimulate","vt.","① 激发；鼓励；激励 ② 刺激；促使；促进"],["Unit 1","Section B","word","intellectual","adj.","智力的；脑力的"],["Unit 1","Section B","word","capacity","n.","① 能力；才能 ② 容量；容积；容纳人数"],["Unit 1","Section B","word","bind","vt.","① 使受（规则或协议）约束 ② 捆；绑（过去式、过去分词均为 bound）"],["Unit 1","Section B","word","connect","vt.","① 联结；连接 ② 联系；关联"],["Unit 1","Section B","word","assured","adj.","有把握的；自信的；肯定的"],["Unit 1","Section B","word","curve","n.","曲线；弧线"],["Unit 1","Section B","word","decent","adj.","① 可接受的；相当好的；像样的 ② 正派的；规矩的"],["Unit 1","Section B","word","boast","v.","夸口；夸耀；吹嘘"],["Unit 1","Section B","word","bond","n. / vi.","（人或团体间的）纽带；联系；契合；关系 / （与某人）培养一种特殊的关系"],["Unit 1","Section B","word","blossom","vi.","发展；成长；繁盛；兴旺"],["Unit 1","Section B","word","decade","n.","十年；十年期"],["Unit 1","Section B","word","genuine","adj.","① 真诚的；诚挚的 ② 真正的；非伪造的"],["Unit 1","Section B","word","instinct","n.","本能；直觉；天性"],["Unit 1","Section B","word","secure","adj.","① 自信的；有把握的；安心的 ② 安全的"],["Unit 1","Section B","word","proactive","adj.","积极主动的；先发制人的"],["Unit 1","Section B","word","stereotype","n.","模式化的思想；旧框框；刻板印象"],["Unit 1","Section B","word","comprehend","v.","理解、领悟（复杂或困难的事物）"],["Unit 1","Section B","word","cultivate","vt.","① 培养、养成（技能、态度或素质） ② 耕；耕作；开垦"],["Unit 1","Section B","word","range","n.","一系列"],["Unit 1","Section B","word","innocence","n.","① 阅世不深；天真；单纯 ② 清白；无罪"],["Unit 1","Section B","word","curiosity","n.","好奇心"],["Unit 1","Section B","word","flexibility","n.","灵活性"],["Unit 1","Section B","word","approach","vt. / v. / n.","处理；对付 / 接近；靠近 / 方式；方法；态度"],["Unit 1","Section B","word","enthusiastically","adv.","热心地；热衷地"],["Unit 1","Section B","word","talent","n.","天资；天赋；才能"],["Unit 1","Section B","word","evolve","v.","① 逐步发展；逐渐演变 ② 进化；进化形成"],["Unit 1","Section B","word","potential","n. / adj.","潜力；潜能 / 可能的；潜在的"],["Unit 1","Section B","word","bold","adj.","果敢的；敢于冒险的；大胆的"],["Unit 1","Section B","word","enormously","adv.","非常；极其"],["Unit 1","Section B","phrase","be about to do sth.","","正要发生；即将做某事"],["Unit 1","Section B","phrase","go off","","离开；走（尤指为了做某事）"],["Unit 1","Section B","phrase","open up","","（机会、新情况）出现；产生"],["Unit 1","Section B","phrase","turn (sb. / sth.) into sth.","","（使）变成"],["Unit 1","Section B","phrase","above all things","","比其他任何事情都重要"],["Unit 1","Section B","phrase","take sb. / sth. seriously","","认真对待某人或某事"],["Unit 1","Section B","phrase","sign up","","报名"],["Unit 1","Section B","phrase","get to sb.","","（非正式）使某人生气或烦恼"],["Unit 1","Section B","phrase","give sb. the benefit of the doubt","","虽有怀疑但还是相信某人；姑且相信某人"],["Unit 1","Section B","phrase","reduce sb. to sth.","","使某人陷入（不利境地）"],["Unit 1","Section B","phrase","as long as","","只要"],["Unit 1","Section B","phrase","give back","","回报"],["Unit 1","Section B","phrase","feel like (doing) sth.","","（口语）想要某物；想做某事"],["Unit 1","Section B","phrase","safe and sound","","（尤指经历危险后）安然无恙的"],["Unit 1","Section B","phrase","take sb. / sth. away","","拿走；带走；使消失"],["Unit 1","Section B","phrase","be born to be / do sth.","","天生适合做……；有成为某类人的天赋"],["Unit 1","Section B","phrase","make it","","① 获得成功 ②（尤指在困难情况下）准时到达；赶上"],["Unit 1","Section B","phrase","sb. can’t wait","","（口语）某人急着……；等不及……"],["Unit 2","Section A","word","clutter","n.","杂乱的东西"],["Unit 2","Section A","word","await","vt.","① 等待；等候 ②（某事）将降临到……身上"],["Unit 2","Section A","word","efficiency","n.","效率；效能"],["Unit 2","Section A","word","embarrassment","n.","① 让人难堪的人；使人为难的事 ② 尴尬；难堪；窘迫"],["Unit 2","Section A","word","tube","n.","（膏状物等的）管状容器；管子"],["Unit 2","Section A","word","paste","n. / vt.","糊状物；膏 /（用糨糊）粘贴"],["Unit 2","Section A","word","toothpaste","n.","牙膏"],["Unit 2","Section A","word","polish","n. / vt.","上光剂；擦光剂；亮光剂 / ① 擦亮；擦光 ② 修改；润色"],["Unit 2","Section A","word","dump","vt.","① 把……倒空 ② 丢弃；扔掉"],["Unit 2","Section A","word","mismatched","adj.","不配对的；不相配的"],["Unit 2","Section A","word","pants","n.","①（尤美）长裤；裤子 ②（英）短内裤"],["Unit 2","Section A","word","closet","n.","（主要用于美式英语）壁橱"],["Unit 2","Section A","word","comic","n. / adj.","①（儿童）连环漫画册 ②（美，复数）报纸的连环漫画栏 / 滑稽的；好笑的"],["Unit 2","Section A","word","fiction","n.","① 小说 ② 虚构的事；想象的事"],["Unit 2","Section A","word","historical","adj.","① 描写历史事件的；基于史实的 ②（有关）历史的"],["Unit 2","Section A","word","stuff","vt. / n.","① 填；塞 ② 填满；装满 /（非正式）某人的物品；某人的所有物"],["Unit 2","Section A","word","sack","n.","大口袋；粗布袋；麻袋"],["Unit 2","Section A","word","stack","v. / n.","（使）整齐地堆起；摞起 / （叠放整齐的）一叠；一堆；一摞"],["Unit 2","Section A","word","plague","n.","① 蝗灾、鼠灾等 ② 瘟疫；疫病"],["Unit 2","Section A","word","clumsy","adj.","①（物体）笨重的 ② 笨拙的；不灵活的"],["Unit 2","Section A","word","charity","n.","① 慈善事业 ② 慈善机构；慈善团体"],["Unit 2","Section A","word","band","n.","① 圈；箍；带 ②（尤指演奏流行音乐的）乐队；乐团"],["Unit 2","Section A","word","curl","v.","卷；（使）弯曲"],["Unit 2","Section A","word","curler","n.","卷发夹"],["Unit 2","Section A","word","strain","vi. / vt.","使劲拉；使劲推；绷紧 / 拉伤；扭伤；损伤"],["Unit 2","Section A","word","haul","vt.","拖；拉"],["Unit 2","Section A","word","donation","n.","① 捐赠物（尤指捐款） ② 捐助（尤指捐钱）"],["Unit 2","Section A","word","curb","n. / vt.","路缘（英式拼法 kerb） / 控制；抑制；约束"],["Unit 2","Section A","word","sore","adj.","（因受伤、感染或运动过量而）痛的；疼痛的"],["Unit 2","Section A","word","ridiculous","adj.","愚蠢的；荒唐的；可笑的"],["Unit 2","Section A","word","toss","vt.","扔、掷、抛（尤指轻的东西）"],["Unit 2","Section A","word","strip","vt.","剥去；除去（表面的东西）"],["Unit 2","Section A","word","craft","n.","（传统手工）工艺；手艺"],["Unit 2","Section A","word","clip","vt.","①（从报纸、杂志等上）剪下 ② 夹住；扣住"],["Unit 2","Section A","word","emotional","adj.","① 情绪激动的（尤指哭泣） ② 情绪（上）的；情感（上）的"],["Unit 2","Section A","word","bug","n.","① 热衷于某事的人；迷 ②（尤美）小虫子"],["Unit 2","Section A","word","reverse","vt. / n. / adj.","推翻、彻底改变（决定、判决、过程等） / 相反情况；正相反 / 颠倒的；相反的"],["Unit 2","Section A","word","token","n.","象征；标志"],["Unit 2","Section A","phrase","free of / from","","无……的；摆脱了……的"],["Unit 2","Section A","phrase","catch oneself doing sth.","","突然意识到自己在做……"],["Unit 2","Section A","phrase","throw sth. away","","扔掉；丢弃"],["Unit 2","Section A","phrase","deal with sth.","","处理；应付"],["Unit 2","Section A","phrase","at a time","","每组；每次；一次"],["Unit 2","Section A","phrase","after all","","① 终究；最终还是 ② 毕竟"],["Unit 2","Section A","phrase","reverse oneself","","（美）在争论中改变主意或立场"],["Unit 2","Section A","phrase","straighten up","","① 把……弄整洁 ② 直起身"],["Unit 2","Section A","phrase","keep sth. back","","① 抑制、控制（情感） ② 隐瞒"],["Unit 2","Section A","phrase","with open arms","","热烈地；欣然"],["Unit 2","Section B","word","limp","adj. / vi.","软的；不强壮的 /（因腿受伤而）跛行；一瘸一拐地走"],["Unit 2","Section B","word","surge","vi. / n.","① 迅速涌动；蜂拥向前 ② 突然上涨；激增 / ①（数量的）急剧增加 ② 某种情感的突发、涌现"],["Unit 2","Section B","word","breeze","n.","微风；和风"],["Unit 2","Section B","word","shiver","vi.","（因寒冷或害怕而）颤抖；哆嗦；发抖"],["Unit 2","Section B","word","complain","v.","抱怨；不满；发牢骚"],["Unit 2","Section B","word","chilly","adj.","寒冷的；冷得难受的"],["Unit 2","Section B","word","stride","vi. / n.","迈大步走；大踏步走（过去式 strode，过去分词 stridden） / 大步；阔步"],["Unit 2","Section B","word","melting","adj.","（固体）融化的；熔化的；溶解的"],["Unit 2","Section B","word","shed","n.","① 工棚；厂房；库房 ② 棚屋；小屋；货棚"],["Unit 2","Section B","word","immense","adj.","巨大的"],["Unit 2","Section B","word","fatigue","n.","疲劳；疲乏；劳累"],["Unit 2","Section B","word","aboard","prep.","在（船、飞机、火车）上；上（船、飞机、火车）"],["Unit 2","Section B","word","hut","n.","（简陋的）小屋；棚屋；茅舍"],["Unit 2","Section B","word","barrel","n.","（中间鼓起的）桶"],["Unit 2","Section B","word","shell","n.","（蜗牛、螃蟹等的）壳；贝壳"],["Unit 2","Section B","word","shellfish","n.","水生有壳动物（单复数同形）"],["Unit 2","Section B","word","bundle","n.","捆；把；扎；束"],["Unit 2","Section B","word","eel","n.","鳗；鳝"],["Unit 2","Section B","word","portion","n.","（数量或总数的）一部分；一份"],["Unit 2","Section B","word","migration","n.","①（鸟或兽的）迁徙 ②（大批人尤为找工作的）移居；迁移"],["Unit 2","Section B","word","Dalmatian","adj.","达尔马提亚的（克罗地亚的一个地区）"],["Unit 2","Section B","word","wrap","vt.","（用纸或布）包；裹（也可用 wrap up）"],["Unit 2","Section B","word","unwrap","vt.","拆开、打开（包装）"],["Unit 2","Section B","word","suspicious","adj.","① 感到怀疑的；认为有问题的 ② 怀疑的；猜疑的"],["Unit 2","Section B","word","suspiciously","adv.","① 感到怀疑地；不信任地 ② 怀疑地；猜疑地"],["Unit 2","Section B","word","pinch","n. / vt.","一小撮 / 捏；掐；夹"],["Unit 2","Section B","word","vanish","vi.","（尤指莫名其妙地）突然不见；消失"],["Unit 2","Section B","word","slope","n.","斜面；斜坡"],["Unit 2","Section B","word","cracker","n.","薄脆饼干"],["Unit 2","Section B","word","peak","n.","① 山顶；山峰 ② 高峰；顶点"],["Unit 2","Section B","word","stretch","v.","①（使）延续；（使）延伸 ②（使）变大；（使）变松；拉长 ③ 伸开、伸展（肢体）"],["Unit 2","Section B","word","overtake","v. / vt.","追上、超过（汽车或人） /（在发展或增长上）超越；超过（过去式 overtook，过去分词 overtaken）"],["Unit 2","Section B","word","anticipate","vt.","预期；预料"],["Unit 2","Section B","word","reluctance","n.","勉强；不情愿"],["Unit 2","Section B","word","stoop","vi.","俯身；弯腰（也可用 stoop down）"],["Unit 2","Section B","word","restraint","n.","① 安全装置（如绳索、安全带等） ② 抑制；克制；控制 ③ 管制措施；限制；控制"],["Unit 2","Section B","word","scrape","v. / vt.","（使）摩擦；擦伤；刮坏 /（用小刀等）刮除"],["Unit 2","Section B","word","delicate","adj.","① 易坏的；易碎的；脆弱的 ② 微妙的；需要谨慎处理的 ③ 精巧的；精致的；精美的"],["Unit 2","Section B","word","grip","vt. / n.","紧握；紧抓 / 紧握；紧抓；握力"],["Unit 2","Section B","word","sway","vi.","摇摆；摆动；摇晃"],["Unit 2","Section B","word","accompany","vt.","陪伴；陪同"],["Unit 2","Section B","word","pureed","adj.","捣压成酱（泥、糊）的"],["Unit 2","Section B","word","tuna","n.","金枪鱼（单复数同形）"],["Unit 2","Section B","word","awkward","adj.","① 笨拙的；不灵巧的 ② 令人尴尬的；使人难堪的"],["Unit 2","Section B","word","sip","n. / v.","一小口（饮料） / 小口地喝；抿；呷"],["Unit 2","Section B","word","champagne","n.","（法国）香槟酒"],["Unit 2","Section B","phrase","slow down","","（使）慢下来；（使）减速"],["Unit 2","Section B","phrase","make sense","","① 有意义；表述清晰；易于理解 ② 是明智的；是合乎情理的"],["Unit 2","Section B","phrase","at least","","① 至少；起码（用于修正前面的话） ② 不少于；至少；起码（用于数量）"],["Unit 2","Section B","phrase","lay sth. out","","铺开；展开"],["Unit 2","Section B","phrase","hang sth. up","","挂起（衣服）"],["Unit 2","Section B","phrase","once in a while","","偶尔；有时；间或"],["Unit 2","Section B","phrase","not care for sth. / sb.","","（正式）不喜欢某物或某人"],["Unit 2","Section B","proper","Virginia","","弗吉尼亚州（美国州名）"],["Unit 2","Section B","proper","Chicago","","芝加哥（美国伊利诺伊州城市）"],["Unit 2","Section B","proper","the Sargasso Sea","","马尾藻海（位于北大西洋）"],["Unit 2","Section B","proper","the Mediterranean","","地中海"],["Unit 2","Section B","proper","Mount Fuji","","富士山（位于日本本州中南部）"],["Unit 2","Section B","proper","the Potomac","","波托马克河（美国中东部河流）"],["Unit 3","Section A","word","tend","v. / vi.","照顾；照料；看护（也可用 tend to） / 倾向；易于；往往会（tend to do sth.）"],["Unit 3","Section A","word","nurture","vt. / n.","① 养育；培育 ② 培养；促进；助长 / 养育；培育；培养；教育"],["Unit 3","Section A","word","deserve","vt.","应得；应受到（奖赏或惩罚）"],["Unit 3","Section A","word","plump","adj.","① 圆鼓鼓的；又大又圆的 ② 胖乎乎的；丰满的"],["Unit 3","Section A","word","vigor","n.","精力；力量；活力；热情"],["Unit 3","Section A","word","breed","vt. / vi. / n.","培植；育（种） /（动物）生育；繁殖 /（动植物的）品种；种"],["Unit 3","Section A","word","crossbreed","vt.","使杂交"],["Unit 3","Section A","word","domesticated","adj.","（动物）驯化的；（植物）人工培养的"],["Unit 3","Section A","word","skeptical","adj.","持怀疑态度的；不相信的（英式拼法 sceptical）"],["Unit 3","Section A","word","self-pollinator","n.","自花传粉种"],["Unit 3","Section A","word","offspring","n.","① 崽兽；幼崽；幼苗 ② 子女；子孙；后代（单复数同形）"],["Unit 3","Section A","word","hybrid","adj. / n.","杂交的 / ① 杂交动物；杂交植物；杂交而成的生物体 ② 混合体"],["Unit 3","Section A","word","transform","vt.","使改观；使变形；使转化"],["Unit 3","Section A","word","deficiency","n.","① 不足；缺乏 ② 缺点；毛病"],["Unit 3","Section A","word","peer","n. / vi.","身份（或地位）相同的人；同龄人；同辈 / 仔细看；端详"],["Unit 3","Section A","word","asteroid","n.","（尤指火星和木星之间的）小行星"],["Unit 3","Section A","word","spotlight","n.","① 公众的瞩目 ② 聚光灯"],["Unit 3","Section A","word","humble","adj.","① 谦逊的；谦虚的 ②（社会地位）低下的；卑微的"],["Unit 3","Section A","word","fame","n.","名声；声望；名誉"],["Unit 3","Section A","word","adulation","n.","（尤指对名人的）过分的赞扬；恭维"],["Unit 3","Section A","word","focus","v. / n.","① 聚焦；集中（注意力） ② 调节（照相机等的）焦距 / 焦点；重点"],["Unit 3","Section A","word","eradicate","vt.","根除；消灭"],["Unit 3","Section A","word","poverty","n.","贫穷；贫困"],["Unit 3","Section A","word","priority","n.","① 优先考虑的事；重点 ② 优先权"],["Unit 3","Section A","word","graft","v.","嫁接"],["Unit 3","Section A","word","moonflower","n.","月光花"],["Unit 3","Section A","word","pumpkin","n.","南瓜"],["Unit 3","Section A","word","trait","n.","特征"],["Unit 3","Section A","word","genetic","adj.","基因的；遗传学的"],["Unit 3","Section A","word","genetics","n.","遗传学"],["Unit 3","Section A","word","staple","n. / adj.","基本食物；主食 / 主要的；最重要的"],["Unit 3","Section A","word","miracle","n.","意外的幸运事；不可思议的事；奇迹"],["Unit 3","Section A","word","sterile","adj.","（生物）不育的；（土地）贫瘠的、不长作物的"],["Unit 3","Section A","word","hybridize","v.","（使）杂交"],["Unit 3","Section A","word","commercial","adj. / n.","商业的；商务的 /（电视或电台的）商业广告"],["Unit 3","Section A","word","soar","vi.","① 猛增；剧增 ② 高飞；翱翔"],["Unit 3","Section A","word","tolerant","adj.","①（植物、动物或机器）耐受的；能耐……的 ② 忍受的；容忍的；宽容的"],["Unit 3","Section A","word","nutritious","adj.","（食物）有营养的；营养丰富的"],["Unit 3","Section A","word","hectare","n.","公顷（等于 10,000 平方米）"],["Unit 3","Section A","word","chrysanthemum","n.","菊花"],["Unit 3","Section A","word","mourn","v.","悼念；哀悼；为……哀痛"],["Unit 3","Section A","word","mourner","n.","吊唁者；哀悼者"],["Unit 3","Section A","word","commemorate","vt.","纪念"],["Unit 3","Section A","phrase","lie down","","躺下"],["Unit 3","Section A","phrase","speak for itself / themselves","","不言而喻；不辩自明"],["Unit 3","Section A","phrase","as well as sth. / sb.","","（除……之外）也；还"],["Unit 3","Section A","phrase","name sb. / sth. after sb. / sth.","","以……的名字给……取名"],["Unit 3","Section A","phrase","devote oneself to","","献身于；专心致力于"],["Unit 3","Section A","phrase","lift sb. out of sth.","","改善某人的处境；帮助某人走出困境"],["Unit 3","Section A","phrase","at first","","起初；起先"],["Unit 3","Section A","phrase","work on sth.","","从事；致力于"],["Unit 3","Section A","phrase","turn one’s attention to sth. / sb.","","开始关注某事或某人"],["Unit 3","Section A","phrase","keep on doing sth.","","继续、不停地做……"],["Unit 3","Section A","phrase","talk of","","说到；谈及"],["Unit 3","Section A","proper","Medal of the Republic","","共和国勋章（中华人民共和国最高荣誉勋章）"],["Unit 3","Section A","proper","World Food Prize","","世界粮食奖（国际粮食领域的最高荣誉）"],["Unit 3","Section A","proper","World Food Prize Foundation","","世界粮食奖基金会"],["Unit 3","Section A","proper","Anjiang Agricultural School","","安江农业学校（现湖南省安江农校纪念园）"],["Unit 3","Section B","word","era","n.","时代；年代"],["Unit 3","Section B","word","victim","n.","受害者；罹难者；罹病者；牺牲品"],["Unit 3","Section B","word","survivor","n.","（事故、战争或疾病的）生还者；幸存者"],["Unit 3","Section B","word","tragedy","n.","① 悲剧性事件；惨剧；惨案 ② 悲剧（作品）"],["Unit 3","Section B","word","subsequent","adj.","随后的；继……之后的"],["Unit 3","Section B","word","shield","vt. / n.","保护；保卫 / 盾；盾牌"],["Unit 3","Section B","word","hail","n. / vt.","① 一阵弹雨；像雹子般袭来的石块等 ② 雹；冰雹 / 把……称赞为；把……誉为"],["Unit 3","Section B","word","bullet","n.","枪弹；子弹；弹头"],["Unit 3","Section B","word","humanity","n.","① 人；人类（总称） ② 仁慈；博爱；同情心 ③ 人文学科（复数 humanities）"],["Unit 3","Section B","word","assist","v.","帮助；援助；协助"],["Unit 3","Section B","word","civilian","adj. / n.","平民的；百姓的；民用的；非军职的 / 平民；老百姓"],["Unit 3","Section B","word","instinctive","adj.","本能的；天性的；直觉的"],["Unit 3","Section B","word","instinctively","adv.","本能地；天性地；直觉地"],["Unit 3","Section B","word","grace","n.","① 善意；礼貌；体谅 ② 优美；优雅"],["Unit 3","Section B","word","circumstance","n.","情况；情形（常用复数）"],["Unit 3","Section B","word","respond","vi.","作出反应；回应"],["Unit 3","Section B","word","responder","n.","回答者；回应者；应答器"],["Unit 3","Section B","word","widow","n.","寡妇；遗孀"],["Unit 3","Section B","word","solemn","adj.","严肃的；郑重的；庄严的"],["Unit 3","Section B","word","solemnly","adv.","严肃地；郑重地；庄严地"],["Unit 3","Section B","word","sergeant","n.","（美国的）警佐；（英国的）巡佐（缩写 Sgt.）"],["Unit 3","Section B","word","commitment","n.","① 承诺 ② 投入；忠诚；奉献"],["Unit 3","Section B","word","automobile","n.","（美）汽车"],["Unit 3","Section B","word","distinct","adj.","① 确实的；显著的 ② 有区别的；不同的；单独的 ③ 清晰的；清楚的；明显的"],["Unit 3","Section B","word","military","adj.","军用的；军事的；军队的"],["Unit 3","Section B","word","personnel","n.","（公司、组织或军队中的）人员；员工；职员"],["Unit 3","Section B","word","jail","n.","监狱；看守所"],["Unit 3","Section B","word","confine","vt.","① 监禁；禁闭 ② 把……局限于；把……限制于"],["Unit 3","Section B","word","solitary","adj.","① 单独的；无伴的 ② 单个的；唯一的"],["Unit 3","Section B","word","chamber","n.","① 作特殊用途的房间（尤指不好的用途） ② 大厅；（尤指）会议厅"],["Unit 3","Section B","word","establish","vt.","① 建立（关系或联系） ② 建立；创立；设立"],["Unit 3","Section B","word","harmony","n.","和睦"],["Unit 3","Section B","word","reconcile","vt. / v.","调和；调解 /（与某人）和解；和好"],["Unit 3","Section B","word","conflict","vi. / n.","矛盾；冲突；抵触 /（意见等的）抵触；冲突；矛盾"],["Unit 3","Section B","word","conflicted","adj.","困惑的；矛盾的"],["Unit 3","Section B","word","advocate","n. / v.","提倡者；拥护者；鼓吹者 / 主张；拥护；鼓吹"],["Unit 3","Section B","word","grief","n.","悲痛；极度悲伤（尤指因所爱之人去世）"],["Unit 3","Section B","word","rage","n. / v.","盛怒；狂怒 /（书面）发怒；怒斥"],["Unit 3","Section B","word","association","n.","① 协会；社团 ②（与某人、机构、组织等的）关系；关联；交往"],["Unit 3","Section B","word","legislation","n.","法规；法律"],["Unit 3","Section B","word","authority","n.","① 权力；当权 ② 专家；权威 ③ 官方机构；政府部门"],["Unit 3","Section B","word","intense","adj.","剧烈的；强烈的"],["Unit 3","Section B","word","involve","vt.","① 牵涉；牵连；影响 ②（作为必要的部分）包含；需要 ③ 鼓励……参与；允许……参加"],["Unit 3","Section B","word","fulfillment","n.","① 履行；实现；达到 ② 满足感；成就感（英式拼法 fulfilment）"],["Unit 3","Section B","phrase","give one’s life","","捐躯；牺牲"],["Unit 3","Section B","phrase","ring out","","发出响亮的声音"],["Unit 3","Section B","phrase","shield sb. / sth. from sb. / sth.","","保护……免受……的影响"],["Unit 3","Section B","phrase","with (good / a good) grace","","有风度地；情愿地"],["Unit 3","Section B","phrase","be / get caught up in sth.","","被卷入；陷入"],["Unit 3","Section B","phrase","in the words of sb. / in sb.’s words","","用某人的话来说"],["Unit 3","Section B","phrase","reserve sth. for sb. / sth.","","（为某人或某种用途）保留；留出"],["Unit 3","Section B","phrase","relate to sth. / sb.","","理解；认同"],["Unit 3","Section B","phrase","make sense of sth.","","理解、弄懂某事（尤指困难或复杂的事）"],["Unit 3","Section B","phrase","sum up","","概括；总结；概述"],["Unit 3","Section B","phrase","in need","","在困难时；在贫困之中"],["Unit 3","Section B","phrase","count on / upon sb. / sth.","","（尤指在困境中）依靠；指望"],["Unit 3","Section B","phrase","lead to sth.","","导致"],["Unit 3","Section B","phrase","call on / upon","","呼吁；号召"],["Unit 3","Section B","proper","Tucson","","图森（美国亚利桑那州城市）"],["Unit 3","Section B","proper","Arizona","","亚利桑那州（美国州名）"],["Unit 3","Section B","proper","Dory Stoddard","","多利·斯托达德（人名）"],["Unit 3","Section B","proper","Mavy","","梅维（人名）"],["Unit 3","Section B","proper","Toronto","","多伦多（加拿大城市）"],["Unit 3","Section B","proper","Ryan Russell","","瑞安·罗素（人名）"],["Unit 3","Section B","proper","Nelson Mandela","","纳尔逊·曼德拉（1918–2013，南非前总统）"],["Unit 3","Section B","proper","Eleanor McMahon","","埃莉诺·麦克马洪（1962 年生，道路共享单车联合会创始人）"],["Unit 3","Section B","proper","Share the Road (Share the Road Cycling Coalition)","","道路共享单车联合会"],["Unit 3","Section B","proper","Greg’s Law","","《格雷格法案》"],["Unit 4","Section A","word","access","n. / vt.","享用权；享用机会 / 存取、获取（尤指计算机数据）"],["Unit 4","Section A","word","psychiatric","adj.","精神病学的；精神病治疗的"],["Unit 4","Section A","word","enlist","vt. / v.","谋求（某人的帮助） /（使）参军；（使）入伍"],["Unit 4","Section A","word","sake","n.","为了某人或某事的缘故（for sb.’s / sth.’s sake 或 for the sake of sb. / sth.）"],["Unit 4","Section A","word","hike","v.","（在山区或乡间）徒步旅行；远足"],["Unit 4","Section A","word","startle","vt.","使（某人）吃惊；吓（某人）一跳"],["Unit 4","Section A","word","addict","vt. / n.","使沉溺；使入迷 / 对……着迷的人"],["Unit 4","Section A","word","addiction","n.","入迷；嗜好"],["Unit 4","Section A","word","brand-new","adj.","全新的；崭新的；未用过的"],["Unit 4","Section A","word","academic","adj.","学术的（尤指与学院或大学教育有关的）"],["Unit 4","Section A","word","decline","vi. / v. / n.","减少；变糟；衰退 / 谢绝；（礼貌地）拒绝 /（数量的）减少；（质量的）下降"],["Unit 4","Section A","word","given","prep.","考虑到；鉴于"],["Unit 4","Section A","word","dramatic","adj.","① 巨大而突然的；急剧的 ② 激动人心的；给人深刻印象的"],["Unit 4","Section A","word","responsible","adj.","① 有责任心的；可靠的；可信赖的 ② 应承担责任的"],["Unit 4","Section A","word","responsibly","adv.","可靠地；可以信赖地"],["Unit 4","Section A","word","compromise","vt. / n.","危及；损害 / 妥协；和解"],["Unit 4","Section A","word","impact","v. / n.","对……有作用或影响 / 作用；影响"],["Unit 4","Section A","word","absorption","n.","① 全神贯注；专心致志 ②（对液体、气体或热量的）吸收"],["Unit 4","Section A","word","generate","vt.","产生；创造"],["Unit 4","Section A","word","psychological","adj.","心理的；心理学的"],["Unit 4","Section A","word","depression","n.","① 抑郁症 ② 沮丧；消沉"],["Unit 4","Section A","word","considerable","adj.","相当大的（尤指能产生影响或很重要）"],["Unit 4","Section A","word","considerably","adv.","很；非常；相当大（多）地"],["Unit 4","Section A","word","essential","adj.","① 绝对必要的；必不可少的 ② 本质的；基本的；根本的"],["Unit 4","Section A","word","significant","adj.","① 重要的；意义重大的 ② 相当数量的；显著的"],["Unit 4","Section A","word","contribute","vi.","促成、造成（某事发生，常与 to 连用）"],["Unit 4","Section A","word","approximately","adv.","（数量、时间等方面）大致；近似"],["Unit 4","Section A","word","predictable","adj.","可预料的；可预见的（有时含贬义）"],["Unit 4","Section A","word","predictably","adv.","预料中地"],["Unit 4","Section A","word","apparent","adj.","显而易见的；明白的"],["Unit 4","Section A","word","symptom","n.","① 症状 ②（大问题的）迹象；征兆；征候"],["Unit 4","Section A","word","numerous","adj.","许多的；很多的"],["Unit 4","Section A","word","trend","n.","趋势；趋向；倾向；动向"],["Unit 4","Section A","word","preliminary","adj.","初步的；预备的"],["Unit 4","Section A","word","post","v.","（在网上）公布、发布（信息）；发（帖）"],["Unit 4","Section A","word","attribute","vt.","把……归因于（attribute sth. to sb. / sth.）"],["Unit 4","Section A","word","comparison","n.","比较"],["Unit 4","Section A","word","interfere","vi.","介入；干涉；干预"],["Unit 4","Section A","word","withdrawal","n.","① 不参加；退出 ② 撤走；收回；取回"],["Unit 4","Section A","word","encounter","n. / vt.","① 相遇；邂逅 ② 遭遇；经历 / ① 偶然碰到（某人） ② 遇到、遭遇（尤指问题或反对）"],["Unit 4","Section A","word","contact","n. / vt.","联系；联络；交往 /（写信、打电话）联系（某人）"],["Unit 4","Section A","word","novelty","n.","新颖；新奇性"],["Unit 4","Section A","word","survive","v.","（经历事故、战争或疾病后）活下来；幸存"],["Unit 4","Section A","word","disastrous","adj.","极其糟糕的；极为失败的；灾难性的"],["Unit 4","Section A","word","obsessive","adj.","痴迷的；迷恋的；沉迷的（含贬义）"],["Unit 4","Section A","word","ardent","adj.","（爱）热烈的；热情的"],["Unit 4","Section A","word","exhaust","vt.","① 使精疲力竭 ② 用完；耗尽"],["Unit 4","Section A","word","exhausting","adj.","使人精疲力竭的"],["Unit 4","Section A","word","undermine","vt.","逐渐削弱（或损害）"],["Unit 4","Section A","word","compulsive","adj.","难以抑制的；冲动的"],["Unit 4","Section A","word","extent","n.","程度；限度；范围"],["Unit 4","Section A","phrase","fly into a rage / temper","","勃然大怒"],["Unit 4","Section A","phrase","devote one’s time / money / attention, etc. to sth.","","为……付出时间、金钱、注意力等"],["Unit 4","Section A","phrase","end up","","（尤指经历一系列意外后）最终处于；到头来"],["Unit 4","Section A","phrase","be headed / heading for sth.","","很可能遭受（不幸）；会招致"],["Unit 4","Section A","phrase","be in danger of (doing) sth.","","面临（坏事发生的）可能性或危险"],["Unit 4","Section A","phrase","no doubt","","无疑；很可能"],["Unit 4","Section A","phrase","thanks to sb. / sth.","","归功于；多亏"],["Unit 4","Section A","phrase","go along","","进行；进展"],["Unit 4","Section A","phrase","in particular","","尤其；特别"],["Unit 4","Section A","phrase","interfere with sth.","","妨碍；阻止"],["Unit 4","Section A","phrase","cut sb. off (from)","","使隔绝；使分离"],["Unit 4","Section A","phrase","in turn","","① 因此；所以 ② 轮流地；依次地"],["Unit 4","Section A","phrase","as for","","关于；至于"],["Unit 4","Section A","proper","Zoey","","佐伊（人名）"],["Unit 4","Section A","proper","Amanda","","阿曼达（人名）"],["Unit 4","Section A","proper","University of Houston","","休斯敦大学（美国公立大学）"],["Unit 4","Section B","word","glimpse","n.","一瞥；飞快的一看"],["Unit 4","Section B","word","install","vt.","① 给（计算机）安装（新软件） ② 安装、设置（设备）"],["Unit 4","Section B","word","ensure","vt.","确保；保证（美式也用 insure）"],["Unit 4","Section B","word","evaluate","vt.","评估；评价"],["Unit 4","Section B","word","claim","vt. / n.","声称；指称 / 声称；断言；主张"],["Unit 4","Section B","word","indifference","n.","缺乏兴趣；漠不关心"],["Unit 4","Section B","word","contrast","vi. / vt. / n.","显出明显的差异；形成对比 / 使成对比；使成对照 / 差异；差别"],["Unit 4","Section B","word","detail","n. / vt.","细节；细微之处 / 详细说明；详述"],["Unit 4","Section B","word","detailed","adj.","详细的；详尽的"],["Unit 4","Section B","word","absolute","adj.","① 十足的；绝对的（用于强调） ② 完全的；彻底的"],["Unit 4","Section B","word","absolutely","adv.","① 确确实实地；绝对（用于强调） ② 完全地；彻底地"],["Unit 4","Section B","word","frank","adj.","坦率的；坦诚的；直言不讳的"],["Unit 4","Section B","word","frankly","adv.","坦白说；坦率地说"],["Unit 4","Section B","word","reluctant","adj.","勉强的；不情愿的"],["Unit 4","Section B","word","switch","vt. / n.","（用开关）改变（机器的运转） /（机器、电灯等的）开关；电闸"],["Unit 4","Section B","word","harness","vt.","利用；控制"],["Unit 4","Section B","word","motive","n.","（尤指隐藏的）动机；原因；目的"],["Unit 4","Section B","word","appealing","adj.","有吸引力的；有趣的"],["Unit 4","Section B","word","forum","n.","①（互联网上的）论坛 ② 论坛；研讨会"],["Unit 4","Section B","word","triumphant","adj.","取得巨大成功的；欢欣鼓舞的；洋洋得意的"],["Unit 4","Section B","word","heartfelt","adj.","衷心的；诚挚的"],["Unit 4","Section B","word","marvel","v.","（对……）感到惊讶；钦佩；赞美"],["Unit 4","Section B","word","spark","vt.","① 引起、导致（尤指骚乱或暴力） ② 激起某人的兴趣、希望、好奇心等"],["Unit 4","Section B","word","response","n.","① 回答；答复 ② 反应；响应"],["Unit 4","Section B","word","distract","vt.","分散、转移（注意力）"],["Unit 4","Section B","word","podcast","n.","播客"],["Unit 4","Section B","word","upload","vt.","上载、上传（文档或程序）"],["Unit 4","Section B","word","irony","n.","① 具有讽刺意味（或出乎意料、令人啼笑皆非）的情况 ② 反语；反话；讥讽"],["Unit 4","Section B","word","overall","adj. / adv.","包括一切的；全部的 / 全部；总共"],["Unit 4","Section B","word","aware","adj.","意识到的；知道的"],["Unit 4","Section B","word","paradox","n.","自相矛盾（的情况）"],["Unit 4","Section B","word","simultaneous","adj.","同时的；同时发生的"],["Unit 4","Section B","word","simultaneously","adv.","同时地；同时发生地"],["Unit 4","Section B","word","capture","vt.","① 引起（注意、想象、兴趣等） ② 夺得；赢得；争得"],["Unit 4","Section B","word","ritual","n.","① 例行公事；老规矩；惯例 ② 正式仪式；典礼"],["Unit 4","Section B","word","interaction","n.","① 交流 ② 相互作用；相互影响"],["Unit 4","Section B","word","process","n.","（为达到某目标的）过程；进程"],["Unit 4","Section B","word","vicinity","n.","临近地区；附近"],["Unit 4","Section B","word","laptop","n.","笔记本电脑；便携式电脑"],["Unit 4","Section B","word","dynamic","n. / adj.","动态；（事物或人）相互作用的方式（作名词用复数 dynamics） / ① 精力充沛的；有创新思想的；志在成功的 ② 不断移动的；不断变化的；动态的"],["Unit 4","Section B","word","reveal","vt.","① 揭示；揭露；透露 ② 展现；显露"],["Unit 4","Section B","word","revealing","adj.","有启迪作用的；发人深省的；透露内情的"],["Unit 4","Section B","word","nevertheless","adv.","然而；不过；尽管如此"],["Unit 4","Section B","word","reflect","vt.","① 显示；反映 ② 反映、映出（影像）"],["Unit 4","Section B","word","define","vt.","① 使明确；规定；说明 ② 给……下定义；解释"],["Unit 4","Section B","word","intertwine","v.","①（使）紧密相连 ②（使）缠结；（使）缠绕在一起"],["Unit 4","Section B","word","lens","n.","透镜；镜片"],["Unit 4","Section B","word","reframe","vt.","用不同的方式表达；换个角度看待"],["Unit 4","Section B","phrase","catch / get / have a glimpse of sb. / sth.","","瞥见；看一眼"],["Unit 4","Section B","phrase","get to do sth.","","（非正式）有机会做……"],["Unit 4","Section B","phrase","all the time","","一直；始终；经常"],["Unit 4","Section B","phrase","hang on sb.’s words / every word","","倾听（或注意）某人说的话或每一个字"],["Unit 4","Section B","phrase","switch off","","（用开关）关掉；关上"],["Unit 4","Section B","phrase","side by side","","并排地；肩并肩地"],["Unit 4","Section B","phrase","at all times","","随时；总是（尤用于正式规定和声明）"],["Unit 4","Section B","phrase","capture sb.’s heart","","赢得某人的心；使某人倾心"],["Unit 4","Section B","phrase","give up sth.","","放弃某事（尤指经常做的事情）"],["Unit 4","Section B","phrase","in between","","在……之间；在……期间"],["Unit 5","Section A","word","eternal","adj.","① 永远的；永恒的 ② 似乎无休止的；没完没了的"],["Unit 5","Section A","word","ceremony","n.","① 典礼；仪式 ② 礼仪；礼节"],["Unit 5","Section A","word","honorary","adj.","①（称号、头衔或学位）荣誉的 ②（职位）名誉的；无报酬的"],["Unit 5","Section A","word","laureate","n.","重要奖项（尤指诺贝尔奖）获得者"],["Unit 5","Section A","word","award","vt. / n.","授予、给予（奖品或奖金）；奖励 / 奖；奖赏；奖金；奖品"],["Unit 5","Section A","word","applause","n.","鼓掌；喝彩"],["Unit 5","Section A","word","salute","vt.","致敬；表示敬意"],["Unit 5","Section A","word","podium","n.","表演台；讲台；乐队指挥台"],["Unit 5","Section A","word","prompt","vt. / adj.","促使；导致；激起 / 迅速的；立刻的；及时的"],["Unit 5","Section A","word","blockade","n.","（对某地的）封锁"],["Unit 5","Section A","word","revolutionary","adj.","① 革命的 ② 革命性的；突破性的；创新的"],["Unit 5","Section A","word","relevant","adj.","相关的；有关的；切题的"],["Unit 5","Section A","word","reform","n. / vt.","改进；改革 / 改革；改进；改良"],["Unit 5","Section A","word","dedication","n.","（对某项活动的）奉献；全身心投入"],["Unit 5","Section A","word","predecessor","n.","①（被取代的）原有事物；前身 ② 前任；前辈"],["Unit 5","Section A","word","conscientious","adj.","勤勉认真的；细心负责的"],["Unit 5","Section A","word","conscientiously","adv.","勤勉认真地；细心负责地"],["Unit 5","Section A","word","derive","v. / vt.","源自 /（从某物中）取得；得到"],["Unit 5","Section A","word","enable","vt.","使可能；使发生"],["Unit 5","Section A","word","manure","n.","粪肥"],["Unit 5","Section A","word","hoe","n.","锄头；（长柄）锄"],["Unit 5","Section A","word","squat","vi.","蹲；蹲坐"],["Unit 5","Section A","word","cease","v.","停止；终止；结束"],["Unit 5","Section A","word","integrate","v.","①（使）融入（某群体或社会）；（使）成为一体 ②（使）合并；成为一体"],["Unit 5","Section A","word","pad","vt.","给（某物）填充软物；用软物保护（某物）"],["Unit 5","Section A","word","padded","adj.","有填充物的；有衬垫的"],["Unit 5","Section A","word","gnaw","v.","啃；咬"],["Unit 5","Section A","word","pickle","n.","腌菜；泡菜；腌黄瓜"],["Unit 5","Section A","word","initiative","n.","① 主动权 ② 自主决断能力；主动性"],["Unit 5","Section A","word","harsh","adj.","①（天气或生活环境）恶劣的；艰苦的 ② 严厉的；残酷的；苛刻的"],["Unit 5","Section A","word","affectionate","adj.","表示爱的；充满深情的；温柔亲切的"],["Unit 5","Section A","word","affectionately","adv.","表示爱地；充满深情地；温柔亲切地"],["Unit 5","Section A","word","premier","n. / adj.","总理；首相 / 最好的；最重要的"],["Unit 5","Section A","word","cordial","adj.","热情友好的；和蔼可亲的"],["Unit 5","Section A","word","cordially","adv.","热情友好地；和蔼可亲地"],["Unit 5","Section A","word","blaze","vt. / vi.","开路；带头；做先导（blaze a trail） / 熊熊燃烧"],["Unit 5","Section A","word","trail","n.","①（乡间或森林里的）小路或小径 ② 痕迹"],["Unit 5","Section A","word","finance","n. / vt.","财政；金融 / 为……提供资金"],["Unit 5","Section A","word","journalism","n.","新闻业；新闻工作"],["Unit 5","Section A","word","withdraw","v. / vt.","（使）退出（活动、组织等） / 取消；不再给予；停止提供（支持或金钱）"],["Unit 5","Section A","word","economic","adj.","经济（上）的"],["Unit 5","Section A","word","crucial","adj.","至关重要的；关键的；决定性的"],["Unit 5","Section A","word","hesitation","n.","（尤指因紧张或不确定而产生的）犹豫；踌躇"],["Unit 5","Section A","word","grass roots","n.","基层民众；草根阶层"],["Unit 5","Section A","phrase","in the spotlight","","（人）备受关注的；为公众瞩目的"],["Unit 5","Section A","phrase","think of sb. / sth.","","① 想起；回忆起 ② 想出（主意、名字、建议等）"],["Unit 5","Section A","phrase","break through (sth.)","","冲破；突破（某物）"],["Unit 5","Section A","phrase","note sth. down","","记下"],["Unit 5","Section A","phrase","put sth. aside","","把……搁在一边；撇开"],["Unit 5","Section A","phrase","out of","","出于；因为"],["Unit 5","Section A","phrase","report for duty","","报到"],["Unit 5","Section A","phrase","except for","","除……之外（表示不包括）"],["Unit 5","Section A","phrase","turn sb. / sth. down","","① 拒绝（提议、要求或邀请） ② 调低（烤箱的温度、收音机的音量等）"],["Unit 5","Section A","proper","the Great Hall of the People","","人民大会堂"],["Unit 5","Section A","proper","Isabel Crook","","伊莎白·柯鲁克（1915–2023，国际共产主义战士、教育家）"],["Unit 5","Section A","proper","David Crook","","大卫·柯鲁克（1910–2000，国际共产主义战士、教育家）"],["Unit 5","Section A","proper","Revolution in a Chinese Village: Ten Mile Inn","","《十里店——中国一个村庄的革命》"],["Unit 5","Section A","proper","the Central Foreign Affairs School","","中央外事学校（北京外国语大学的前身）"],["Unit 5","Section A","proper","Beijing Foreign Studies University","","北京外国语大学"],["Unit 5","Section A","proper","the Soviet Union","","苏联（1991 年解体）"],["Unit 5","Section A","proper","the University of Leeds","","利兹大学（英国公立综合性大学）"],["Unit 5","Section B","word","variable","n. / adj.","易变的事；可变因素 / 易变的；多变的"],["Unit 5","Section B","word","contradiction","n.","（说法、信念、观点等的相互）矛盾；不一致"],["Unit 5","Section B","word","cinematic","adj.","电影的"],["Unit 5","Section B","word","intimate","adj.","亲密的；密切的"],["Unit 5","Section B","word","magnetic","adj.","① 有吸引力的；有魅力的 ② 有磁性的；有磁力的"],["Unit 5","Section B","word","sensitive","adj.","① 善解人意的；体恤的 ② 敏感的；容易生气的"],["Unit 5","Section B","word","deliberate","adj.","故意的；有意的；蓄意的"],["Unit 5","Section B","word","motion","n.","① 运动；移动 ②（手或头的）示意动作"],["Unit 5","Section B","word","sequence","n.","① 一连串；连续 ② 顺序；次序；先后"],["Unit 5","Section B","word","narrative","n.","（尤指小说中的）叙述；记叙"],["Unit 5","Section B","word","retreat","vi.","① 离开；离去；退去；后退 ② 撤退"],["Unit 5","Section B","word","abandon","vt.","① 离弃；放弃；遗弃；抛弃 ② 中止"],["Unit 5","Section B","word","abandoned","adj.","被离弃的；被遗弃的；被抛弃的"],["Unit 5","Section B","word","windshield","n.","（车辆前部的）挡风玻璃（英式英语用 windscreen）"],["Unit 5","Section B","word","steer","v.","掌舵；驾驶"],["Unit 5","Section B","word","steering","n.","（汽车、船等的）转向装置；操纵装置"],["Unit 5","Section B","word","intact","adj.","完好无损的；未受损伤的"],["Unit 5","Section B","word","continuous","adj.","连续不停的；不间断的"],["Unit 5","Section B","word","continuously","adv.","连续不停地；不间断地"],["Unit 5","Section B","word","mission","n.","（尤指给予被派遣人员的）重要任务；使命"],["Unit 5","Section B","word","utter","vt.","讲；说出"],["Unit 5","Section B","word","inevitable","adj.","必然发生的；难以避免的"],["Unit 5","Section B","word","inevitably","adv.","必然发生地；难以避免地"],["Unit 5","Section B","word","drag","vt.","（使劲而吃力地）拖；拉；扯；拽"],["Unit 5","Section B","word","spill","vi. / v.","（人群）涌出（spill out 等） /（使）溢出；泼洒；溅出"],["Unit 5","Section B","word","elaborate","adj. / v.","精心制作的 / 详尽说明；阐述"],["Unit 5","Section B","word","drama","n.","① 戏剧性事件 ② 戏剧；电视剧；广播剧"],["Unit 5","Section B","word","rigid","adj.","①（因强烈的感情而）僵硬的；僵直的 ②（方法、体制等）严格死板的；僵化的"],["Unit 5","Section B","word","farewell","n.","（旧式用语）告别"],["Unit 5","Section B","word","occurrence","n.","① 发生的事；事件 ② 发生；出现"],["Unit 5","Section B","word","interpret","vt. / v.","把……理解或解释为 / 口译"],["Unit 5","Section B","word","abrupt","adj.","突然的；出其不意的"],["Unit 5","Section B","word","abruptly","adv.","突然地；出其不意地"],["Unit 5","Section B","word","detect","vt.","① 察觉、发觉、发现（尤指不明显的事） ② 查出；测出"],["Unit 5","Section B","word","conductor","n.","（电或热的）导体"],["Unit 5","Section B","word","panic","n. / v.","惶恐；惊恐；惊慌 /（使）恐慌；（使）惊慌失措（变形 panicked、panicking）"],["Unit 5","Section B","word","splash","vi.","哗啦哗啦地使水飞溅（也可用 splash about / around）"],["Unit 5","Section B","word","scare","vt.","吓唬；使惊恐；使害怕"],["Unit 5","Section B","word","scared","adj.","惊恐的；害怕的；担忧的"],["Unit 5","Section B","word","spontaneous","adj.","自然发生的；一时冲动的；自发的"],["Unit 5","Section B","word","spontaneously","adv.","自然发生地；一时冲动地；自发地"],["Unit 5","Section B","word","transparent","adj.","① 直率的；坦诚的 ② 透明的；清澈的"],["Unit 5","Section B","word","curse","vt. / n.","（用魔法）诅咒 / 咒；咒语"],["Unit 5","Section B","word","cursed","adj.","① 遭到诅咒的 ② 受某事折磨的（be cursed with / by sth.）"],["Unit 5","Section B","word","relief","n.","① 宽慰；宽心；轻松 ②（病痛的）减轻；缓解"],["Unit 5","Section B","word","rational","adj.","①（行为、思想等）理性的；合理的；明智的 ②（人）理智的；清醒的"],["Unit 5","Section B","word","tendency","n.","倾向；较大的可能性"],["Unit 5","Section B","word","masculine","adj.","属于男性的；男子气概的"],["Unit 5","Section B","word","feminine","adj.","女性的；优雅的；娇柔的"],["Unit 5","Section B","word","restrain","vt.","① 克制、控制、忍住（情绪、行为） ②（常指用武力）阻止；制止；抑制"],["Unit 5","Section B","word","restrained","adj.","克制的；自制的；拘谨的"],["Unit 5","Section B","phrase","in … terms","","谈及；就……而言；在……方面"],["Unit 5","Section B","phrase","in comparison","","相比之下；比较起来"],["Unit 5","Section B","phrase","make up for sth.","","弥补；补偿"],["Unit 5","Section B","phrase","at the time","","当时"],["Unit 5","Section B","phrase","on a mission","","执行任务"],["Unit 5","Section B","phrase","pull away","","开始驶离；开走"],["Unit 5","Section B","phrase","in a new / bad / different, etc. light","","从新的、不利的、不同的等角度看"],["Unit 5","Section B","phrase","as well","","（除……外）还；又；也"],["Unit 5","Section B","phrase","look sb. in the eye","","正视某人"],["Unit 5","Section B","phrase","be born with sth.","","天生有（某种疾病、性格等）"],["Unit 5","Section B","proper","Donald","","唐纳德（人名）"],["Unit 5","Section B","proper","Jessica","","杰西卡（人名）"],["Unit 5","Section B","proper","John Gray","","约翰·格雷（1951 年生，美国作家和大众心理学家）"],["Unit 6","Section A","word","marathon","n.","马拉松（长跑）"],["Unit 6","Section A","word","route","n.","① 路线 ② 途径；方法"],["Unit 6","Section A","word","endurance","n.","（忍）耐力"],["Unit 6","Section A","word","regardless","adv.","不管；不顾（regardless of）"],["Unit 6","Section A","word","contract","n. / v. / vi.","契约；合同；合约 /（使）签订合同；（使）立约 / 缩小；收缩；缩短"],["Unit 6","Section A","word","prominent","adj.","重要的；知名的；显赫的"],["Unit 6","Section A","word","sponsor","n. / vt.","（表演、广播节目、体育赛事等的）赞助者；赞助商 / 赞助、资助（体育赛事、演出、团体等）"],["Unit 6","Section A","word","furnish","vt.","① 提供；供应 ② 为（房屋或房间）配备家具"],["Unit 6","Section A","word","substantial","adj.","① 大量的；重大的；有重要影响的 ② 大而坚固的；大而结实的"],["Unit 6","Section A","word","mechanism","n.","① 机构；结构；机制；体制 ② 机械装置；机件；工作部件"],["Unit 6","Section A","word","contest","n. / vt.","比赛；竞赛 / 竞争；争夺；角逐"],["Unit 6","Section A","word","distinction","n.","① 优秀；卓越；杰出 ② 差别；区别；差异"],["Unit 6","Section A","word","amateur","adj. / n.","业余爱好的；非职业的 / 业余爱好者"],["Unit 6","Section A","word","attendance","n.","出席；参加；上学；到场"],["Unit 6","Section A","word","odd","adj.","奇特的；古怪的；异常的"],["Unit 6","Section A","word","invisible","adj.","无法看到的；看不见的"],["Unit 6","Section A","word","assemble","v. / vt.","聚集；集合；收集 / 组装；装配"],["Unit 6","Section A","word","assembled","adj.","聚集在一起的"],["Unit 6","Section A","word","assert","vt.","（坚决）主张；断言"],["Unit 6","Section A","word","react","vi.","（作出）反应"],["Unit 6","Section A","word","publicity","n.","报道；关注"],["Unit 6","Section A","word","crush","n. / vt.","拥挤的人群 / 压碎；压坏；压扁"],["Unit 6","Section A","word","gear","n.","① 服装；用具；装备 ② 排挡；挡位"],["Unit 6","Section A","word","shuffle","vi.","拖着脚步走"],["Unit 6","Section A","word","commentator","n.","实况解说员；实况播音员"],["Unit 6","Section A","word","concerned","adj.","① 焦急的；担忧的 ②（与某事）有关的；有牵连的"],["Unit 6","Section A","word","welfare","n.","① 幸福；康乐；安康 ②（政府或组织的）福利救济"],["Unit 6","Section A","word","insane","adj.","① 愚蠢的；疯狂的 ② 精神错乱的；患精神病的"],["Unit 6","Section A","word","outrun","vt.","跑得比……快"],["Unit 6","Section A","word","margin","n.","①（获胜者在时间或票数上领先的）幅度；差额；差数 ② 页边空白处"],["Unit 6","Section A","word","endear","vt.","使受欢迎；使被喜爱（endear sb. to sb.）"],["Unit 6","Section A","word","despite","prep.","尽管；虽然；任凭"],["Unit 6","Section A","word","dim","v. / adj.","①（使）减弱；（使）变淡 ②（使）变暗；（使）亮度降低 / 阴暗的；昏暗的"],["Unit 6","Section A","word","stroke","n. / vt.","中风；卒中；脑卒中 / 轻抚；轻摸"],["Unit 6","Section A","word","legend","n.","① 传奇人物 ② 传说；传奇（故事）"],["Unit 6","Section A","word","magnificent","adj.","壮丽的；宏伟的；值得赞扬的"],["Unit 6","Section A","word","brilliant","adj.","①（英，非正式）很好的；杰出的 ② 光亮的；明亮的"],["Unit 6","Section A","word","individual","n. / adj.","个人；个体 / 单独的；个别的"],["Unit 6","Section A","phrase","be under (a) contract to sb. / sth.","","与……订有合同"],["Unit 6","Section A","phrase","up to sth.","","（数量或数目）多达……"],["Unit 6","Section A","phrase","in attendance","","出席（重要的或官方的活动）"],["Unit 6","Section A","phrase","might (just) as well","","相当于；和……一样"],["Unit 6","Section A","phrase","go on","","① 接着说 ② 继续做；继续下去"],["Unit 6","Section A","phrase","leave sb. / sth. behind","","① 把……抛在后面 ② 忘记带走；留下"],["Unit 6","Section A","phrase","out loud","","大声地"],["Unit 6","Section A","phrase","fall ill","","生病"],["Unit 6","Section A","phrase","keep at it","","（口语）坚持干；继续苦干"],["Unit 6","Section A","phrase","come to / gain prominence","","成名；崭露头角"],["Unit 6","Section A","phrase","give sth. away","","分送、送掉（不需要的东西）"],["Unit 6","Section A","phrase","pass away","","去世（委婉说法）"],["Unit 6","Section A","phrase","to this day","","直到现在；至今"],["Unit 6","Section A","proper","Cliff Young","","克里夫·杨（1922–2003，澳大利亚农夫，1983 年悉尼至墨尔本超级马拉松冠军）"],["Unit 6","Section A","proper","Sydney","","悉尼（澳大利亚城市）"],["Unit 6","Section A","proper","Melbourne","","墨尔本（澳大利亚城市）"],["Unit 6","Section B","word","mold","vt. / n.","① 塑造、影响（某人） ② 使……成形；用模子制作；浇铸 / 模具；铸模（英式拼法 mould）"],["Unit 6","Section B","word","sustain","vt.","保持；维持；使持续"],["Unit 6","Section B","word","inspiration","n.","灵感"],["Unit 6","Section B","word","stimulation","n.","刺激；激励；兴奋作用"],["Unit 6","Section B","word","generous","adj.","① 宽宏大量的 ② 慷慨的；大方的"],["Unit 6","Section B","word","emphasize","vt.","强调；着重指出"],["Unit 6","Section B","word","mutual","adj.","① 相互的；彼此的 ② 共有的；共同的"],["Unit 6","Section B","word","obligation","n.","（道义或法律上的）义务；职责；责任"],["Unit 6","Section B","word","graceful","adj.","① 有风度的；得体的 ② 优美的；优雅的；雅致的"],["Unit 6","Section B","word","abstract","adj. / n.","纯理论上的；纯概念的；抽象的 /（演讲、文章等的）摘要；概要"],["Unit 6","Section B","word","concept","n.","概念；观念；想法"],["Unit 6","Section B","word","application","n.","① 应用 ② 申请（书）"],["Unit 6","Section B","word","strategy","n.","① 策划；规划；部署；统筹安排 ② 策略；计策；行动计划"],["Unit 6","Section B","word","cooperation","n.","合作；协作"],["Unit 6","Section B","word","inherent","adj.","内在的；固有的；生来就有的"],["Unit 6","Section B","word","inherently","adv.","内在地；固有地；生来就有地"],["Unit 6","Section B","word","overcome","vt.","控制（感情）；克服（困难）"],["Unit 6","Section B","word","lacking","adj.","缺少的；不足的"],["Unit 6","Section B","word","envious","adj.","妒忌的；羡慕的"],["Unit 6","Section B","word","fundamental","adj.","① 根本的；基本的；基础的 ② 必不可少的；十分重要的"],["Unit 6","Section B","word","positive","adj.","① 好的；有助益的；积极的 ② 肯定的；确信的"],["Unit 6","Section B","word","outcome","n.","结果；结局；后果"],["Unit 6","Section B","word","ambition","n.","① 追求；夙愿；理想 ② 抱负；雄心；野心"],["Unit 6","Section B","word","participation","n.","参加；参与"],["Unit 6","Section B","word","competitive","adj.","① 竞争的；竞争性的 ② 竞争性强的；有竞争力的"],["Unit 6","Section B","word","hazard","n.","危险；隐患"],["Unit 6","Section B","word","intensity","n.","强烈；剧烈"],["Unit 6","Section B","word","emphasis","n.","重点；重要性；强调"],["Unit 6","Section B","word","exclusive","adj.","专用的；独有的；独享的"],["Unit 6","Section B","word","exclusively","adv.","仅仅；单独地；专门地"],["Unit 6","Section B","word","outlook","n.","①（对生活和世界的）看法；观点；态度 ② 前景；远景"],["Unit 6","Section B","word","demanding","adj.","①（人）要求严格的；（尤指）苛求的 ② 要求高的；需要技能的；费力的"],["Unit 6","Section B","word","excessive","adj.","过度的；过多的"],["Unit 6","Section B","word","drain","vt.","① 使筋疲力尽 ② 使流走；使排出"],["Unit 6","Section B","word","draining","adj.","使人筋疲力尽的"],["Unit 6","Section B","word","consequence","n.","后果"],["Unit 6","Section B","word","desirable","adj.","值得拥有的；渴望获得的；令人向往的"],["Unit 6","Section B","word","rate","n.","①（某事发生的）速率；速度 ② 比率；率"],["Unit 6","Section B","word","accomplishment","n.","① 成就；成绩 ② 完成；实现"],["Unit 6","Section B","word","adapt","v. / vt.","（使）适应；（使）适合 / 改造；改装"],["Unit 6","Section B","word","extreme","adj. / n.","① 极大的；极度的 ② 极端的；偏激的；过分的 / 极端（尤用于谈论两个相反的事物）"],["Unit 6","Section B","word","extremely","adv.","极度；极其"],["Unit 6","Section B","word","pave","vt.","（用石块或混凝土板）铺、铺砌、铺筑（路、地面等）"],["Unit 6","Section B","phrase","the here and now","","现时"],["Unit 6","Section B","phrase","early on","","在初期；开始不久"],["Unit 6","Section B","phrase","free ride","","白白得到的好处"],["Unit 6","Section B","phrase","blame sb. / sth. for sth.","","责怪；指责；把……归咎于"],["Unit 6","Section B","phrase","cancel out","","抵消"],["Unit 6","Section B","phrase","on the surface","","表面上；从外表看；乍一看"],["Unit 6","Section B","phrase","in shape","","健康状况良好"],["Unit 6","Section B","phrase","the way / ways of the world","","大多数人的行为方式；世道；事情发生的规律"],["Unit 6","Section B","phrase","pave the way for sth.","","为……铺平道路；为……创造条件"],["Unit 6","Section B","proper","Juvenal","","尤维纳利斯（约 55 年至约 127 年，古罗马讽刺诗人）"]];
+const WORDS=RAW.map(a=>({unit:a[0],section:a[1],kind:a[2],en:a[3],pos:a[4],zh:a[5]}));
+const byEn={}; WORDS.forEach(w=>byEn[w.en.toLowerCase()]=w);
+let store={stats:{},known:{}};
+try{const s=localStorage.getItem('engFinal2026'); if(s) store=JSON.parse(s);}catch(e){}
+function save(){try{localStorage.setItem('engFinal2026',JSON.stringify(store));}catch(e){} renderHome();}
+function stat(en){return store.stats[en]||{seen:0,wrong:0,right:0};}
+function record(en,ok){const s=stat(en);s.seen++; if(ok)s.right++;else s.wrong++; store.stats[en]=s; if(ok&&s.right>=2&&s.wrong===0)store.known[en]=1; save();}
+function isWrong(w){const s=stat(w.en);return s.wrong>0&&s.right<=s.wrong;}
+function isKnown(w){return !!store.known[w.en];}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function showTab(name){document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
+['home','quiz','cloze','reading','flash','list','writing'].forEach(t=>document.getElementById('tab-'+t).classList.toggle('hidden',t!==name));
+window.scrollTo(0,0);}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+function renderHome(){
+ const wrong=WORDS.filter(isWrong).length, known=WORDS.filter(isKnown).length;
+ const seen=WORDS.filter(w=>stat(w.en).seen>0).length;
+ document.getElementById('homeStats').innerHTML=
+ [['词表总量','700 条'],['已练过',seen+' 条'],['错题本',wrong+' 条'],['已掌握',known+' 条']]
+ .map(x=>'<div class="stat"><b>'+x[1]+'</b>'+x[0]+'</div>').join('');
+}
+/* ---------- quiz ---------- */
+let quiz=null,qTimerId=null;
+function poolFor(range,kind){
+ let p=WORDS.filter(w=>w.kind!=='proper');
+ if(range.startsWith('Unit'))p=p.filter(w=>w.unit===range);
+ if(range==='wrong')p=p.filter(isWrong);
+ if(range==='unknown')p=p.filter(w=>!isKnown(w));
+ if(kind!=='mix')p=p.filter(w=>w.kind===kind);
+ return p;
+}
+function zhSegs(zh){return zh.split(/[；;、，,／/（）()①②③\s]+/).filter(s=>s.length>=2);}
+function distractors(item,pool){
+ const sameKind=pool.filter(w=>w.kind===item.kind&&w.en!==item.en);
+ const scored=sameKind.map(w=>{
+  let s=Math.random()*2;
+  if(w.unit===item.unit)s+=3;
+  if(item.pos&&w.pos&&w.pos.split('/')[0].trim()===item.pos.split('/')[0].trim())s+=2;
+  const a=item.en.toLowerCase(),b=w.en.toLowerCase();
+  let pre=0;while(pre<Math.min(a.length,b.length)&&a[pre]===b[pre])pre++;
+  s+=pre*0.7; if(Math.abs(a.length-b.length)<=2)s+=1;
+  const seg=new Set(zhSegs(item.zh));
+  if(zhSegs(w.zh).some(x=>seg.has(x)))s-=6; /* avoid near-synonym ambiguity */
+  return{w,s};
+ }).sort((x,y)=>y.s-x.s);
+ const out=[],usedZh=new Set([item.zh]),usedEn=new Set([item.en.toLowerCase()]);
+ for(const {w} of scored){ if(out.length>=3)break;
+  if(usedZh.has(w.zh)||usedEn.has(w.en.toLowerCase()))continue;
+  out.push(w);usedZh.add(w.zh);usedEn.add(w.en.toLowerCase());}
+ return out;
+}
+const PREPS=['of','to','in','on','for','with','from','at','by','into','upon','against','about','over','after','before'];
+function makeQuestion(item,pool,dirPref){
+ let dir=dirPref;
+ if(dir==='mix'){
+   if(item.kind==='phrase'){
+     const toks=item.en.split(/\s+/);
+     const prepIdx=toks.map((t,i)=>PREPS.includes(t.toLowerCase())?i:-1).filter(i=>i>0);
+     if(prepIdx.length&&Math.random()<0.35){
+       const i=prepIdx[Math.floor(Math.random()*prepIdx.length)];
+       const ans=toks[i].toLowerCase();
+       const opts=shuffle([ans,...shuffle(PREPS.filter(p=>p!==ans)).slice(0,3)]);
+       const shown=toks.map((t,j)=>j===i?'____':t).join(' ');
+       return{item,type:'prep',prompt:'短语填空：<b>'+esc(shown)+'</b><br><span class="pos">意思：'+esc(item.zh)+'</span>',options:opts,answer:opts.indexOf(ans)};
+     }
+   }
+   dir=Math.random()<0.6?'en2zh':'zh2en';
+ }
+ const ds=distractors(item,pool);
+ if(dir==='en2zh'){
+   const opts=shuffle([item,...ds]);
+   return{item,type:dir,prompt:esc(item.en)+(item.pos?' <span class="pos">'+esc(item.pos)+'</span>':'')+'<br><span class="pos">'+item.unit+' · '+(item.kind==='phrase'?'短语':'单词')+'，选正确释义</span>',
+     options:opts.map(o=>o.zh),answer:opts.indexOf(item)};
+ }else{
+   const opts=shuffle([item,...ds]);
+   return{item,type:dir,prompt:esc(item.zh)+'<br><span class="pos">'+item.unit+(item.pos?' · '+esc(item.pos):'')+'，选对应英文</span>',
+     options:opts.map(o=>o.en),answer:opts.indexOf(item)};
+ }
+}
+function startQuiz(){
+ const range=document.getElementById('qRange').value,kind=document.getElementById('qKind').value,
+ dir=document.getElementById('qDir').value,count=+document.getElementById('qCount').value,
+ mode=document.getElementById('qMode').value;
+ let pool=poolFor(range,kind);
+ if(pool.length<8){alert('这个范围词太少（'+pool.length+' 条），先去刷闪卡或换范围。');return;}
+ let picked=[];
+ if(kind==='mix'){
+   const nPhrase=Math.min(pool.filter(w=>w.kind==='phrase').length,Math.round(count*0.32));
+   picked=[...shuffle(pool.filter(w=>w.kind==='phrase')).slice(0,nPhrase),
+           ...shuffle(pool.filter(w=>w.kind==='word')).slice(0,count-nPhrase)];
+   if(picked.length<count)picked=picked.concat(shuffle(pool.filter(w=>!picked.includes(w))).slice(0,count-picked.length));
+ }else picked=shuffle(pool).slice(0,Math.min(count,pool.length));
+ picked=shuffle(picked);
+ quiz={qs:picked.map(it=>makeQuestion(it,WORDS.filter(w=>w.kind!=='proper'),dir)),
+       idx:0,answers:new Array(picked.length).fill(-1),mode,started:Date.now(),done:false};
+ document.getElementById('quizResult').classList.add('hidden');
+ document.getElementById('quizBox').classList.remove('hidden');
+ startTimer('qTimer',count*36,()=>{if(quiz&&!quiz.done)submitQuiz(true);});
+ renderQuestion();
+}
+function quickQuiz(){showTab('quiz');document.getElementById('qRange').value='all';document.getElementById('qKind').value='mix';
+ document.getElementById('qDir').value='mix';document.getElementById('qCount').value='25';document.getElementById('qMode').value='exam';startQuiz();}
+function renderQuestion(){
+ const q=quiz.qs[quiz.idx],box=document.getElementById('quizBox');
+ const answered=quiz.answers.filter(a=>a>=0).length;
+ box.innerHTML='<div class="qmeta">第 '+(quiz.idx+1)+' / '+quiz.qs.length+' 题 · 已答 '+answered+' · '+(quiz.mode==='exam'?'模拟模式（交卷后判）':'练习模式')+'</div>'
+ +'<div class="qtext">'+q.prompt+'</div><div class="opts">'
+ +q.options.map((o,i)=>'<button class="opt'+(quiz.answers[quiz.idx]===i?' sel':'')+'" onclick="answerQuiz('+i+')">'+'ABCD'[i]+'. '+esc(o)+'</button>').join('')
+ +'</div><div class="feedback" id="qFeed"></div>'
+ +'<div class="controls"><button class="btn" onclick="quizMove(-1)" '+(quiz.idx===0?'disabled':'')+'>上一题</button>'
+ +'<button class="btn" onclick="quizMove(1)" '+(quiz.idx===quiz.qs.length-1?'disabled':'')+'>下一题</button>'
+ +'<button class="btn primary" onclick="submitQuiz(false)">交卷</button></div>';
+}
+function answerQuiz(i){
+ if(!quiz||quiz.done)return;
+ const q=quiz.qs[quiz.idx];
+ if(quiz.mode==='practice'&&quiz.answers[quiz.idx]>=0)return;
+ quiz.answers[quiz.idx]=i;
+ if(quiz.mode==='practice'){
+   const ok=i===q.answer; record(q.item.en,ok);
+   document.querySelectorAll('#quizBox .opt').forEach((el,j)=>{
+     el.classList.toggle('right',j===q.answer);
+     el.classList.toggle('wrong',j===i&&!ok);});
+   document.getElementById('qFeed').innerHTML=ok?'<span class="ok">✓ 对了。</span> '+esc(q.item.en)+' — '+esc(q.item.zh)
+     :'<span class="bad">✗ 错了，正确答案 '+'ABCD'[q.answer]+'。</span> '+esc(q.item.en)+(q.item.pos?' '+esc(q.item.pos):'')+' — '+esc(q.item.zh)+'（已进错题本）';
+ }else renderQuestion();
+}
+function quizMove(d){quiz.idx=Math.min(quiz.qs.length-1,Math.max(0,quiz.idx+d));renderQuestion();}
+function submitQuiz(timeout){
+ if(!quiz||quiz.done)return;
+ const un=quiz.answers.filter(a=>a<0).length;
+ if(!timeout&&un>0&&!confirm('还有 '+un+' 题没答，确定交卷？考试时没答的也要蒙一个。'))return;
+ quiz.done=true;clearInterval(qTimerId);document.getElementById('qTimer').textContent='';
+ let score=0;const wrongs=[];
+ quiz.qs.forEach((q,i)=>{const ok=quiz.answers[i]===q.answer;if(ok)score++;else wrongs.push({q,i});
+   if(quiz.mode==='exam')record(q.item.en,ok);});
+ const mins=((Date.now()-quiz.started)/60000).toFixed(1);
+ const box=document.getElementById('quizResult');box.classList.remove('hidden');
+ box.innerHTML='<h2>得分 '+score+' / '+quiz.qs.length+'（用时 '+mins+' 分钟）</h2>'
+ +(wrongs.length?'<p><b>错题 '+wrongs.length+' 道</b>（已进错题本，今天再刷一遍）：</p>'+wrongs.map(({q,i})=>
+   '<div class="review-item"><b>第'+(i+1)+'题</b> '+esc(q.item.en)+(q.item.pos?' '+esc(q.item.pos):'')+' — '+esc(q.item.zh)
+   +'<br><span class="small">'+q.item.unit+' '+q.item.section+' · 你选 '+(quiz.answers[i]>=0?'ABCD'[quiz.answers[i]]:'未答')+'，正确 '+'ABCD'[q.answer]+'. '+esc(q.options[q.answer])+'</span></div>').join('')
+   :'<p class="ok"><b>全对。</b>换个单元或加到 50 题继续。</p>')
+ +'<div class="controls" style="margin-top:12px"><button class="btn primary" onclick="startQuiz()">再来一套</button>'
+ +'<button class="btn" onclick="showTab(\'list\');setListMode(\'wrong\')">看错题本</button></div>';
+ box.scrollIntoView({behavior:'smooth'});
+}
+function startTimer(id,secs,onEnd){
+ clearInterval(id==='qTimer'?qTimerId:id==='cTimer'?cTimerId:rTimerId);
+ const el=document.getElementById(id);let left=secs;
+ const tick=()=>{const m=Math.floor(left/60),s=left%60;
+   el.textContent='⏱ '+m+':'+String(s).padStart(2,'0');
+   if(left<=0){clearInterval(id==='qTimer'?qTimerId:id==='cTimer'?cTimerId:rTimerId);el.textContent='⏱ 时间到';onEnd&&onEnd();}
+   left--;};
+ tick();
+ const iv=setInterval(tick,1000);
+ if(id==='qTimer')qTimerId=iv;else if(id==='cTimer')cTimerId=iv;else rTimerId=iv;
+}
+/* ---------- cloze ---------- */
+const CLOZES=[
+{unit:'Unit 1',title:'Fresh start（大学新开始）',
+ text:'College gives every student a valuable {1} to {2} new subjects and discover a real {3}. Many resources are {4} on campus, but students must take {5} for their own learning. If we {6} good habits early, we can develop our {7} step by step. Instead of fearing change, we should {8} it and be {9} in planning our time. In this way, the first year can lay a solid {10} for the future.',
+ answers:['opportunity','explore','passion','available','responsibility','cultivate','potential','embrace','proactive','foundation'],
+ distractors:['triumph','routine','overwhelm','sculpture','virtually']},
+{unit:'Unit 2',title:'Loving parents, loving children（父母与孩子）',
+ text:'When Mei returned home, she found her old room full of {1}. She wanted to {2} everything at once, but her mother said each object was a {3} of love. Mei became {4} and nearly cried. Her father offered to {5} her while she sorted the boxes and handled the {6} glass cups with care. He understood her {7} to throw anything away. After an {8} silence, Mei admitted that she had not {9} how hard it would be. In the end, they put the old clothes into a {10} box together.',
+ answers:['clutter','dump','token','emotional','accompany','delicate','reluctance','awkward','anticipate','donation'],
+ distractors:['ridiculous','immense','fatigue','vanish','sore']},
+{unit:'Unit 3',title:'Heroes of our time（我们时代的英雄）',
+ text:'True heroes are often {1} people. They {2} our respect not because they are famous, but because they serve others. Yuan Longping worked for decades to {3} hunger and lift farmers out of {4}. He made food security a {5} of his life. His {6} to research never weakened, and he remained an {7} for farmers. Such {8} is the real mark of a hero. Thanks to his work, {9} generations can enjoy better lives. Patience, in his case, was not just a habit but a {10} of character.',
+ answers:['humble','deserve','eradicate','poverty','priority','commitment','advocate','humanity','subsequent','trait'],
+ distractors:['fame','tragedy','bullet','commercial','sterile']},
+{unit:'Unit 4',title:'Social media matters（社交媒体）',
+ text:'For many students, social media {1} can cause a clear {2} in study quality. Its {3} is easy to see: short videos take a {4} amount of time every day. Heavy use may also {5} to anxiety, because constant notifications {6} us from reading. It is therefore {7} to set limits. Once students become {8} of how much time they spend online, they can protect real {9} with friends. {10}, social media is still a useful tool when it is used with care.',
+ answers:['addiction','decline','impact','significant','contribute','distract','essential','aware','interaction','nevertheless'],
+ distractors:['glimpse','podcast','irony','reluctant','switch']},
+{unit:'Unit 5',title:'Friendship across border and gender（跨越边界的友谊）',
+ text:'A close friendship is {1}, but it is not built in a day. Good friends are {2} to each other\u2019s feelings and use {3} words when one of them is in trouble. It is {4} to listen before giving advice. When a friend tries to {5} into a new culture, patient support matters more than advice that may not be {6}. Friends should also be {7} about their needs, so that a {8} discussion can replace silent anger. Disagreements are {9}; what matters is avoiding the {10} to judge too quickly.',
+ answers:['intimate','sensitive','affectionate','crucial','integrate','relevant','transparent','rational','inevitable','tendency'],
+ distractors:['ceremony','pickle','abrupt','masculine','retreat']},
+{unit:'Unit 6',title:'Winning is not everything（赢不是一切）',
+ text:'A marathon requires {1} more than speed. {2} of age, runners must train for months. Even {3} athletes cannot win every race, and there is not always a {4} prize at the finish line. For {5} runners, however, finishing itself is a source of {6}. Along the route, {7} encouragement keeps people going; many feel an {8} to help a stranger who is struggling. The real {9} is not the medal but the ability to {10} effort until the end.',
+ answers:['endurance','regardless','prominent','substantial','amateur','inspiration','mutual','obligation','accomplishment','sustain'],
+ distractors:['contract','gear','insane','abstract','margin']}
+];
+let cloze=null,cTimerId=null;
+function initCloze(){document.getElementById('cSel').innerHTML=CLOZES.map((c,i)=>'<option value="'+i+'">'+c.unit+' · '+esc(c.title)+'</option>').join('');}
+function startCloze(){
+ const c=CLOZES[+document.getElementById('cSel').value];
+ const bank=shuffle([...c.answers,...c.distractors]);
+ cloze={c,bank,done:false};
+ const box=document.getElementById('clozeBox');box.classList.remove('hidden');
+ let html='<h3>'+c.unit+' · '+esc(c.title)+'</h3><div class="bank">'
+  +bank.map((w,i)=>'<div>'+'ABCDEFGHIJKLMNO'[i]+'. '+esc(w)+'</div>').join('')+'</div>';
+ html+='<p class="passage">'+c.text.replace(/\{(\d+)\}/g,(m,n)=>'<b>('+n+')</b><input class="blank" maxlength="1" data-blank="'+n+'" aria-label="第'+n+'空">')+'</p>';
+ html+='<div class="controls"><button class="btn primary" onclick="submitCloze()">交卷（/10）</button><span class="small">每空只填一个大写字母</span></div><div id="clozeResult"></div>';
+ box.innerHTML=html;
+ box.querySelectorAll('.blank').forEach(inp=>{
+   inp.addEventListener('input',()=>{inp.value=inp.value.toUpperCase().replace(/[^A-O]/g,'').slice(0,1);
+     if(inp.value){const next=box.querySelector('[data-blank="'+(+inp.dataset.blank+1)+'"]');if(next)next.focus();}});
+ });
+ startTimer('cTimer',9*60,null);
+}
+function submitCloze(){
+ if(!cloze||cloze.done)return;cloze.done=true;clearInterval(cTimerId);document.getElementById('cTimer').textContent='';
+ const {c,bank}=cloze;let score=0;const rows=[];
+ c.answers.forEach((ans,i)=>{
+   const inp=document.querySelector('[data-blank="'+(i+1)+'"]');
+   const letter=(inp.value||'').toUpperCase();
+   const chosen=letter?bank['ABCDEFGHIJKLMNO'.indexOf(letter)]:'';
+   const ok=chosen===ans;if(ok)score++;
+   const w=byEn[ans.toLowerCase()];if(w)record(w.en,ok);
+   inp.style.borderColor=ok?'#15803d':'#b91c1c';inp.style.background=ok?'#dcfce7':'#fee2e2';inp.disabled=true;
+   rows.push('<div class="review-item"><b>('+ (i+1) +')</b> '+(ok?'<span class="ok">✓</span>':'<span class="bad">✗ 你填 '+(letter||'空')+(chosen?'（'+esc(chosen)+'）':'')+'</span>')
+     +' 正确 <b>'+'ABCDEFGHIJKLMNO'[bank.indexOf(ans)]+'. '+esc(ans)+'</b>'+(w?' — '+esc(w.zh):'')+'</div>');
+ });
+ document.getElementById('clozeResult').innerHTML='<h3>得分 '+score+' / 10</h3>'+rows.join('')
+ +'<div class="controls"><button class="btn primary" onclick="startCloze()">重做本篇（选项重新打乱）</button></div>';
+}
+/* ---------- reading ---------- */
+const READINGS=[
+{title:'阅读 1 · Social media and attention（Unit 4 主题）',
+ paras:[
+ 'For many college students, the phone is the first thing they touch in the morning and the last thing they put down at night. Social media makes it easy to keep in contact with friends, follow the news and share ideas. Yet a growing number of studies suggest that heavy use has a significant impact on attention. When notifications arrive every few minutes, they distract students from reading, and it becomes harder to return to deep work.',
+ 'The problem is not simply the amount of time spent online. Researchers point out that short, frequent checks train the brain to expect novelty. As a result, a long textbook chapter may feel boring by comparison, even when the student is interested in the subject. Some students also report a decline in sleep quality, because they continue scrolling late at night. Poor sleep can then contribute to anxiety and weaker memory the next day.',
+ 'Nevertheless, the answer is not to give up social media completely. Students who set clear limits — for example, checking messages only at fixed times — often keep the benefits of interaction without the constant interruption. Others turn off non-essential notifications during study hours. In short, social media is a useful tool, but only when students, rather than the platform, decide how it is used.'],
+ vocab:['significant','impact','distract','novelty','decline','contribute','nevertheless','interaction','essential'],
+ qs:[
+  {q:'What is the main idea of the passage?',opts:['Students should give up social media completely.','Social media is useful but heavy use harms attention, so limits are needed.','Phones are the main cause of poor memory.','Textbooks are more interesting than short videos.'],a:1,why:'全文先讲好处，再讲沉迷的危害，最后说设限而非完全放弃。'},
+  {q:'According to the passage, why does a textbook chapter feel boring?',opts:['Because textbooks are badly written.','Because students are not interested in their subjects.','Because frequent checks train the brain to expect novelty.','Because notifications arrive during exams.'],a:2,why:'第二段：short, frequent checks train the brain to expect novelty。'},
+  {q:'Poor sleep is mentioned as a result of ____.',opts:['checking messages at fixed times','continuing to scroll late at night','reading long chapters','turning off notifications'],a:1,why:'第二段：they continue scrolling late at night → decline in sleep quality。'},
+  {q:'The word "distract" in Paragraph 1 is closest in meaning to ____.',opts:['attract strongly','take attention away from','connect with','remind of'],a:1,why:'distract = 分散、转移注意力，词表 Unit 4 Section B。'},
+  {q:'Which of the following would the author most probably agree with?',opts:['Platforms should decide how students use social media.','Turning off all notifications is the only solution.','Students should control their own use of social media.','Interaction with friends online is harmful.'],a:2,why:'结尾：only when students, rather than the platform, decide how it is used。'}]},
+{title:'阅读 2 · Winning is not everything（Unit 3 / 6 主题）',
+ paras:[
+ 'Every year, thousands of amateur runners join marathons around the world. Few of them expect to win a substantial prize. For most, the real accomplishment is simply to finish. A marathon requires endurance, patience and months of training, and even prominent athletes cannot guarantee success on the day. Weather, health and luck all play a part.',
+ 'What keeps ordinary runners going is often mutual encouragement. Along the route, strangers cheer for each other, share water and help anyone who falls ill. Many runners say they feel an obligation to support others, because they themselves were once helped in the same way. In this sense, the race becomes a lesson in humanity as well as a test of the body.',
+ 'Critics sometimes ask why people spend so much time on a contest they cannot win. The answer, runners say, is that winning is not everything. The discipline of training can sustain them in study and work, and the memory of finishing becomes a lasting source of inspiration. Regardless of the result, they have proved something to themselves — and that, for many, is the true prize.'],
+ vocab:['amateur','substantial','accomplishment','endurance','prominent','mutual','obligation','humanity','sustain','inspiration','regardless'],
+ qs:[
+  {q:'What is the main idea of the passage?',opts:['Marathons are only for prominent athletes.','For most runners, finishing and mutual support matter more than winning.','Training for a marathon is a waste of time.','Luck is the most important factor in a race.'],a:1,why:'标题即主旨：赢不是一切，完成与互助更重要。'},
+  {q:'According to the passage, most amateur runners ____.',opts:['expect to win a large prize','train only for a few days','mainly aim to finish the race','run without any help'],a:2,why:'第一段：the real accomplishment is simply to finish。'},
+  {q:'Why do runners help strangers along the route?',opts:['Because the rules require it.','Because they were once helped themselves and feel they should do the same.','Because it helps them run faster.','Because they want a substantial prize.'],a:1,why:'第二段：they themselves were once helped in the same way。'},
+  {q:'The word "sustain" in the last paragraph is closest in meaning to ____.',opts:['keep supporting','suddenly stop','measure','hide'],a:0,why:'sustain = 保持、维持、使持续，词表 Unit 6 Section B。'},
+  {q:'The author\u2019s attitude toward amateur marathon runners is ____.',opts:['critical','admiring','indifferent','doubtful'],a:1,why:'全文肯定他们的坚持与互助，态度是欣赏的。'}]}
+];
+let reading=null,rTimerId=null;
+function initReading(){document.getElementById('rSel').innerHTML=READINGS.map((r,i)=>'<option value="'+i+'">'+esc(r.title)+'</option>').join('');}
+function highlight(text,vocab){
+ let out=esc(text);
+ vocab.slice().sort((a,b)=>b.length-a.length).forEach(v=>{
+   const w=byEn[v.toLowerCase()];const tip=w?esc(w.en+' — '+w.zh):v;
+   out=out.replace(new RegExp('\\b('+v+')\\b','gi'),'<mark title="'+tip+'">$1</mark>');
+ });
+ return out;
+}
+function startReading(){
+ const r=READINGS[+document.getElementById('rSel').value];reading={r,done:false};
+ const box=document.getElementById('readingBox');box.classList.remove('hidden');
+ box.innerHTML='<h3>'+esc(r.title)+'</h3>'
+ +r.paras.map(p=>'<p class="passage">'+highlight(p,r.vocab)+'</p>').join('')
+ +r.qs.map((q,i)=>'<div class="review-item"><p><b>'+(i+1)+'. '+esc(q.q)+'</b></p><div class="opts">'
+   +q.opts.map((o,j)=>'<button class="opt" data-rq="'+i+'" data-ro="'+j+'" onclick="pickReading('+i+','+j+')">'+'ABCD'[j]+'. '+esc(o)+'</button>').join('')
+   +'</div><div class="feedback" id="rFeed'+i+'"></div></div>').join('')
+ +'<div class="controls"><button class="btn primary" onclick="submitReading()">交卷</button></div><div id="readingResult"></div>';
+ reading.answers=new Array(r.qs.length).fill(-1);
+ startTimer('rTimer',9*60,null);
+}
+function pickReading(i,j){if(!reading||reading.done)return;reading.answers[i]=j;
+ document.querySelectorAll('[data-rq="'+i+'"]').forEach(el=>el.classList.toggle('sel',+el.dataset.ro===j));}
+function submitReading(){
+ if(!reading||reading.done)return;reading.done=true;clearInterval(rTimerId);document.getElementById('rTimer').textContent='';
+ let score=0;
+ reading.r.qs.forEach((q,i)=>{const ok=reading.answers[i]===q.a;if(ok)score++;
+  document.querySelectorAll('[data-rq="'+i+'"]').forEach(el=>{const j=+el.dataset.ro;
+    el.classList.toggle('right',j===q.a);el.classList.toggle('wrong',j===reading.answers[i]&&!ok);});
+  document.getElementById('rFeed'+i).innerHTML=(ok?'<span class="ok">✓</span> ':'<span class="bad">✗ 正确 '+'ABCD'[q.a]+'。</span> ')+esc(q.why);});
+ document.getElementById('readingResult').innerHTML='<h3>得分 '+score+' / '+reading.r.qs.length+'</h3><p class="small">考试阅读每篇 5 题、约 9 分钟。错题回原文找定位句，不要凭印象。</p>';
+}
+/* ---------- flashcards ---------- */
+let flash={list:[],idx:0,flipped:false};
+function startFlash(){
+ const range=document.getElementById('fRange').value,kind=document.getElementById('fKind').value;
+ let p=WORDS.slice();
+ if(range.startsWith('Unit'))p=p.filter(w=>w.unit===range);
+ if(range==='wrong')p=p.filter(isWrong);
+ if(range==='unknown')p=p.filter(w=>!isKnown(w));
+ if(kind!=='mix')p=p.filter(w=>w.kind===kind);
+ if(!p.length){alert('这个范围没有词。先做一套单选，错题会自动进来。');return;}
+ flash={list:shuffle(p),idx:0,flipped:false};renderFlash();
+}
+function renderFlash(){
+ const w=flash.list[flash.idx];if(!w)return;
+ document.getElementById('fProg').textContent=(flash.idx+1)+' / '+flash.list.length+' · '+w.unit+' '+w.section;
+ document.getElementById('flashCard').innerHTML='<div class="big">'+esc(w.en)+'</div>'
+  +(w.pos?'<div class="qmeta">'+esc(w.pos)+'</div>':'')
+  +(flash.flipped?'<div class="mean">'+esc(w.zh)+'</div>':'<div class="small" style="margin-top:14px">点卡片看释义</div>');
+}
+function flipFlash(){flash.flipped=!flash.flipped;renderFlash();}
+function flashMove(d){if(!flash.list.length)return;flash.idx=(flash.idx+d+flash.list.length)%flash.list.length;flash.flipped=false;renderFlash();}
+function markFlash(known){const w=flash.list[flash.idx];if(!w)return;
+ if(known){store.known[w.en]=1;record(w.en,true);}else{delete store.known[w.en];record(w.en,false);}
+ flashMove(1);}
+function speakFlash(){const w=flash.list[flash.idx];if(!w||!window.speechSynthesis)return;
+ const u=new SpeechSynthesisUtterance(w.en.replace(/sb\.|sth\./g,''));u.lang='en-US';speechSynthesis.speak(u);}
+/* ---------- list ---------- */
+function setListMode(m){document.getElementById('lMode').value=m;renderList();}
+function renderList(){
+ const q=document.getElementById('lSearch').value.trim().toLowerCase(),
+ range=document.getElementById('lRange').value,kind=document.getElementById('lKind').value,
+ mode=document.getElementById('lMode').value,hide=document.getElementById('lHideZh').checked;
+ let p=WORDS.filter(w=>(range==='all'||w.unit===range)&&(kind==='all'||w.kind===kind)
+  &&(mode==='all'||(mode==='wrong'&&isWrong(w))||(mode==='unknown'&&!isKnown(w))||(mode==='known'&&isKnown(w)))
+  &&(!q||w.en.toLowerCase().includes(q)||w.zh.includes(q)));
+ document.getElementById('lCount').textContent='共 '+p.length+' 条'+(p.length>300?'（只显示前 300 条，用搜索或筛选缩小范围）':'');
+ document.getElementById('lTable').innerHTML='<tr><th>英文</th><th>词性</th><th>中文释义</th><th>出处</th><th>状态</th></tr>'
+ +p.slice(0,300).map(w=>{const s=stat(w.en);
+   return '<tr><td class="en">'+esc(w.en)+'</td><td>'+esc(w.pos)+'</td><td>'+(hide?'<span class="small">（已遮住，取消勾选查看）</span>':esc(w.zh))+'</td>'
+   +'<td class="small">'+w.unit+' '+w.section.replace('Section ','')+'</td>'
+   +'<td class="small">'+(isKnown(w)?'已掌握':s.seen?('练'+s.seen+' 错'+s.wrong):'未练')+'</td></tr>';}).join('');
+}
+function copyWrong(){
+ const wrong=WORDS.filter(isWrong);
+ if(!wrong.length){alert('错题本是空的，先做一套题。');return;}
+ const text=wrong.map(w=>w.en+(w.pos?' '+w.pos:'')+' — '+w.zh+'（'+w.unit+'）').join('\n');
+ const done=()=>alert('已复制 '+wrong.length+' 条错题，可粘贴到备忘录。');
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,()=>fallbackCopy(text,done));
+ else fallbackCopy(text,done);
+}
+function fallbackCopy(text,done){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+ ta.select();try{document.execCommand('copy');done();}catch(e){alert(text);}ta.remove();}
+/* ---------- writing ---------- */
+const WRITING=[
+{unit:'Unit 1',theme:'Traces of the past（过去的痕迹 / 回忆与变化）',
+ dir:'童年回忆、家乡或学校的变化、老照片、传统文化的保留',
+ frames:['Looking back on my childhood, I can still remember ...',
+ 'Great changes have taken place in my hometown over the past few years.',
+ 'The past reminds us where we come from and encourages us to move forward.'],
+ example:'例子思路：济南老街 / 小时候的游戏 → 现在的样子 → 感慨珍惜。'},
+{unit:'Unit 2',theme:'A break for fun（休闲娱乐）',
+ dir:'课余爱好、电影 / 音乐 / 游戏、如何放松',
+ frames:['After a busy week of study, I usually relax by ...',
+ 'Proper entertainment not only refreshes our mind but also brings us closer to our friends.',
+ 'The key is to strike a balance between study and rest.'],
+ example:'例子思路：和室友打乒乓球 / 看电影 → 放松又增进感情 → 别沉迷。'},
+{unit:'Unit 3',theme:'Life moments（人生时刻）',
+ dir:'难忘的经历、重要的日子、第一次做某事',
+ frames:['It was one of the most unforgettable moments in my life.',
+ 'That experience taught me that ...',
+ 'Life is made up of small moments, and each of them deserves to be treasured.'],
+ example:'例子思路：刚来成都理工报到 / 第一次离家 → 紧张到适应 → 成长。'},
+{unit:'Unit 4',theme:'Getting from A to B（交通出行）',
+ dir:'出行方式对比、绿色出行、旅行交通',
+ frames:['With the development of transportation, traveling has become much more convenient.',
+ 'Compared with driving, taking the subway is cheaper and more environmentally friendly.',
+ 'We should choose a way that is both convenient and green.'],
+ example:'例子思路：成都地铁 vs 打车；或高铁回家，门到门更省折腾。'},
+{unit:'Unit 5',theme:'Relax and explore（放松与探索 / 旅行）',
+ dir:'旅行经历、探索新地方、假期计划',
+ frames:['Traveling enables us to see different scenery and experience different cultures.',
+ 'During the trip, I not only relaxed myself but also broadened my horizons.',
+ 'Exploring the unknown makes life more colorful.'],
+ example:'例子思路：成都周边游 / 假期回济南 → 见闻 → 收获。'},
+{unit:'Unit 6',theme:'Wit and fit（机智与健康 / 运动健身）',
+ dir:'体育锻炼、健康生活方式、保持身心健康',
+ frames:['Health is the foundation of everything we do.',
+ 'Regular exercise helps us keep fit and relieve pressure from study.',
+ 'We should develop good habits, such as getting up early and eating a balanced diet.'],
+ example:'例子思路：每天运动一小时 / 打乒乓球 → 精神更好、学习效率高。'}
+];
+function renderWriting(){
+ document.getElementById('writingBox').innerHTML=WRITING.map(u=>{
+  return '<div class="card"><h3>'+u.unit+' · '+esc(u.theme)+'</h3>'
+   +'<p><b>可能考法：</b>'+esc(u.dir)+'</p>'
+   +'<p><b>可直接套的句子（背这 3 句，考试换例子）：</b></p><ol>'+u.frames.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ol>'
+   +'<p class="small">'+esc(u.example)+'</p></div>';
+ }).join('')
+ +'<div class="card"><h3>读写教程的词也能用进作文</h3><p>单词表里这几个连接词和通用词，写哪个主题都用得上：<b>nevertheless</b>（然而）、<b>in particular</b>（尤其）、<b>in comparison</b>（相比之下）、<b>after all</b>（毕竟）、<b>foundation</b>（基础）、<b>significant</b>（重要的）、<b>cultivate</b>（培养）、<b>potential</b>（潜力）。用对一两个就够，不要硬塞生词。</p></div>';
+}
+/* ---------- keys / init ---------- */
+document.addEventListener('keydown',e=>{
+ const active=document.querySelector('#tabs button.active').dataset.tab;
+ if(active==='quiz'&&quiz&&!quiz.done){
+   if(['1','2','3','4'].includes(e.key))answerQuiz(+e.key-1);
+   else if(/^[a-dA-D]$/.test(e.key)&&document.activeElement.tagName!=='INPUT')answerQuiz(e.key.toUpperCase().charCodeAt(0)-65);
+   else if(e.key==='Enter'&&quiz.idx<quiz.qs.length-1)quizMove(1);
+ }
+ if(active==='flash'&&flash.list.length){
+   if(e.key===' '){e.preventDefault();flipFlash();}
+   if(e.key==='ArrowRight')flashMove(1);
+   if(e.key==='ArrowLeft')flashMove(-1);
+ }
+});
+initCloze();initReading();renderHome();renderList();renderWriting();
+</script>
+</body>
+</html>
